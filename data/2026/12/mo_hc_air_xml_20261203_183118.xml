@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<InfoAlert xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="InfoAlert.xsd">
+  <System>
+    <SysAuthor>SMG-CPT</SysAuthor>
+    <SysPubdate>2026-12-03 17:30 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <InfoAlertReport>
+      <Inforce>1</Inforce>
+      <grade>101</grade>
+      <ValidFor>2026-12-03 17:29</ValidFor>
+      <Title>
+        <Chinese>ç©ºæ°£è³ªéç¹å¥æç¤º</Chinese>
+        <Portuguese>Alerta de Qualidade do Ar</Portuguese>
+        <English>Air Quality Alert</English>
+      </Title>
+      <Description>
+        <Chinese>é æä»ææ¬æ¾³ä¹ç©ºæ°£è³ªéæéè³ä¸è¯æ°´å¹³ï¼æ£æå¼å¸ç³»çµ±ç¾çæå¿èçäººå£«ãå­å©¦ãåç«¥åé·èæç¡éæ¸å°æ¶å¤åçæ´»åï¼ä»¥åå¨æ¶å¤éççæéï¼å¦äº¤éç¹å¿å°æ¹ã(æ¼ 2026å¹´12æ03æ¥17æ29å æ´æ°)</Chinese>
+        <Portuguese>Espera-se que, esta noite, o nÃ­vel da qualidade do ar seja insalubre. Pessoas com doenÃ§as cardÃ­acas ou respiratÃ³rias, grÃ¡vidas, crianÃ§as e idosos sÃ£o aconselhadas a reduzir ao mÃ­nimo as actividades extenuantes e o tempo de permanÃªncia ao ar livre, nomeadamente Ã¡reas com trÃ¡fego intenso.( Data de actualizaÃ§Ã£o: 2026-12-03 17H29 )</Portuguese>
+        <English>The air quality level is expected to be bad tonight. People with existing heart or respiratory illnesses, pregnant women, children and elderly are advised to reduce to the minimum outdoor strenuous activities, and the time of staying outdoor, such as areas with heavy traffic.( Update Time: 2026-12-03 17H29 )</English>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+        <redirectURL>
+          <Chinese>https://www.dsmg.gov.mo/zh-hant/air-quality-index</Chinese>
+          <English>https://www.dsmg.gov.mo/en/air-quality-index</English>
+          <Portuguese>https://www.dsmg.gov.mo/pt/air-quality-index</Portuguese>
+        </redirectURL>
+      </Description>
+      <TTS>
+        <Chinese>é æä»ææ¬æ¾³ä¹ç©ºæ°£è³ªéæéè³ä¸è¯æ°´å¹³ï¼æ£æå¼å¸ç³»çµ±ç¾çæå¿èçäººå£«ãå­å©¦ãåç«¥åé·èæç¡éæ¸å°æ¶å¤åçæ´»åï¼ä»¥åå¨æ¶å¤éççæéï¼å¦äº¤éç¹å¿å°æ¹ã</Chinese>
+        <Portuguese>Espera-se que, esta noite, o nÃ­vel da qualidade do ar seja insalubre. Pessoas com doenÃ§as cardÃ­acas ou respiratÃ³rias, grÃ¡vidas, crianÃ§as e idosos sÃ£o aconselhadas a reduzir ao mÃ­nimo as actividades extenuantes e o tempo de permanÃªncia ao ar livre, nomeadamente Ã¡reas com trÃ¡fego intenso.</Portuguese>
+        <English>The air quality level is expected to be bad tonight. People with existing heart or respiratory illnesses, pregnant women, children and elderly are advised to reduce to the minimum outdoor strenuous activities, and the time of staying outdoor, such as areas with heavy traffic.</English>
+      </TTS>
+      <Icon>
+        <IconURL>
+          <Chinese>https://www.dsmg.gov.mo/uploads/media/page/c_bad.png</Chinese>
+          <English>https://www.dsmg.gov.mo/uploads/media/page/e_bad.png</English>
+          <Portuguese>https://www.dsmg.gov.mo/uploads/media/page/p_bad.png</Portuguese>
+        </IconURL>
+      </Icon>
+    </InfoAlertReport>
+    <Complementary>
+      <Tips>
+        <Chinese>å»ºè­°æ¡åçé é²æªæ½:æ£æå¼å¸ç³»çµ±ç¾çæå¿èçäººå£«ãå­å©¦ãåç«¥åé·èæç¡éæ¸å°æ¶å¤åçæ´»åï¼ä»¥åå¨æ¶å¤éççæéï¼ç¹å¥å¨äº¤éç¹å¿å°æ¹ã</Chinese>
+        <Portuguese>AcÃ§Ãµes Preventivas Sugeridas:Pessoas com doenÃ§as cardÃ­acas ou respiratÃ³rias, grÃ¡vidas, crianÃ§as e idosos sÃ£o aconselhadas a reduzir ao mÃ­nimo as actividades extenuantes e o tempo de permanÃªncia ao ar livre, especialmente em Ã¡reas com trÃ¡fego intenso.</Portuguese>
+        <English>Suggested Precautionary Actions:People with existing heart or respiratory illnesses, pregnant woman, children and elderly are advised to reduce to the minimum outdoor strenuous activities, and the time of staying outdoor, especially in areas with heavy traffic.</English>
+      </Tips>
+      <Other>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Other>
+    </Complementary>
+  </Custom>
+</InfoAlert>
