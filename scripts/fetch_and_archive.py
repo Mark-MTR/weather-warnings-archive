@@ -127,26 +127,31 @@ def add_cache_buster(url: str) -> str:
 def fetch_content(url, method, headers, body, api_name):
     variants = [("with-buster", True), ("url-only", False)] if method == "GET" else [("url-only", False)]
 
+    # === 防呆处理：清理 Worker URL 的空格，并强制补全 https:// ===
+    worker_url = CF_WORKER_URL.strip()
+    if not worker_url.startswith("http"):
+        worker_url = "https://" + worker_url
+
     for variant_name, use_buster in variants:
         for attempt in range(1, MAX_RETRIES + 1):
             req_url = add_cache_buster(url) if use_buster else url
             
             # === 拦截深圳气象局请求，走 Cloudflare Worker 中转 ===
             if "121.com.cn" in req_url:
-                # 将真实 URL 编码作为参数
                 encoded_target = urllib.parse.quote(req_url, safe='')
-                req_url = f"{CF_WORKER_URL}?target={encoded_target}"
-                # 注入密钥供 Worker 验证
-                headers["X-Relay-Secret"] = CF_WORKER_SECRET
+                # 确保 URL 结尾只有一个斜杠
+                base_url = worker_url.rstrip("/")
+                req_url = f"{base_url}/?target={encoded_target}"
+                headers["X-Relay-Secret"] = CF_WORKER_SECRET.strip()
 
-            # 构建 curl 命令：-s静默 -L跟随重定向 --compressed解压
+            # 【调试打印】把最终拼接出来的 URL 打印出来，方便排查
+            print(f"[调试] {api_name} 实际请求 URL: {req_url}")
+
+            # 构建 curl 命令
             cmd = ["curl", "-s", "-L", "--compressed"]
-            
-            # 注入请求头
             for k, v in headers.items():
                 cmd.extend(["-H", f"{k}: {v}"])
                 
-            # 处理 POST（目前全是 GET，保留兼容）
             if method == "POST":
                 cmd.extend(["-X", "POST"])
                 if body is not None:
@@ -154,13 +159,12 @@ def fetch_content(url, method, headers, body, api_name):
                         cmd.extend(["-H", "Content-Type: application/json"])
                     cmd.extend(["-d", json.dumps(body)])
             
-            # 将 HTTP 状态码附加在输出末尾
             cmd.extend(["-w", "\n---CURL_HTTP_CODE:%{http_code}---"])
             cmd.append(req_url)
             
             try:
-                # 执行系统 curl
                 process = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', timeout=REQUEST_TIMEOUT)
+                # ... 后面的代码保持原样，不需要改动 ...
                 
                 if process.returncode != 0:
                     err = process.stderr.strip()
