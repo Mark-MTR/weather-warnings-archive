@@ -4,43 +4,29 @@ import os
 import sys
 import time
 import uuid
-import subprocess  # 新增：调用系统原生命令
-from datetime import datetime
+import subprocess
+import urllib.parse
 import xml.etree.ElementTree as ET
+from datetime import datetime
 
-# ---------- 配置（保持原样） ----------
+# ================= 配置区 =================
+# 从环境变量读取 Cloudflare Worker 配置（GitHub Actions 会在 Secrets 中注入）
+# 如果本地测试，可以在这里填入你的真实 URL 和密码，或者通过命令行 set 设置
+CF_WORKER_URL = os.environ.get("CF_WORKER_URL")
+CF_WORKER_SECRET = os.environ.get("CF_WORKER_SECRET")
+
 APIS = {
     "szWarn_all": {
         "url": "https://weather.121.com.cn/data_cache/szWeather/warn/szWarn_all.json",
-        "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://weather.sz.gov.cn/",
-            "Accept": "application/json, text/plain, */*",
-        },
     },
     "szAlarm": {
         "url": "https://weather.121.com.cn/data_cache/szWeather/alarm/szAlarm.json",
-        "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://weather.sz.gov.cn/",
-            "Accept": "application/json, text/plain, */*",
-        },
     },
     "szImportantTips": {
         "url": "https://weather.121.com.cn/data_cache/szWeather/szImportantTips.json",
-        "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://weather.sz.gov.cn/",
-            "Accept": "application/json, text/plain, */*",
-        },
     },
     "szWarnPre": {
         "url": "https://tf.121.com.cn/weather/typhoonWeb/lwsWarnpre.txt",
-        "headers": {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Referer": "https://weather.sz.gov.cn/",
-            "Accept": "application/json, text/plain, */*",
-        },
     },
     "hk_swt": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=swt&lang=sc",
     "mo_specInfo_xml":   {"url": "https://xml.dsmg.gov.mo/specInfo.xml",       "method": "GET", "type": "xml"},
@@ -68,20 +54,18 @@ CACHE_DIR = ".cache"
 CACHE_FILE = os.path.join(CACHE_DIR, "last_hash.json")
 DATA_DIR = "data"
 
-# === 防缓存配置 ===
 DEFAULT_HEADERS = {
-    "User-Agent": "GitHub-Actions-Archive/1.0 (+force-refresh)",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
     "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate",
     "Pragma": "no-cache",
     "Expires": "0",
 }
 
 REQUEST_TIMEOUT = 30
-MAX_RETRIES = 3          # 每个变体最多尝试次数
-RETRY_BACKOFF = 2        # 重试退避基数（秒）
+MAX_RETRIES = 3
+RETRY_BACKOFF = 2
 
-
-# ---------- 哈希（不变） ----------
+# ================= 哈希工具 =================
 def stable_hash_json(content: str) -> str:
     try:
         data = json.loads(content)
@@ -101,7 +85,6 @@ def stable_hash_json(content: str) -> str:
     except Exception:
         return hashlib.md5(content.encode("utf-8")).hexdigest()
 
-
 def stable_hash_xml(content: str) -> str:
     try:
         root = ET.fromstring(content)
@@ -118,46 +101,44 @@ def stable_hash_xml(content: str) -> str:
     except Exception:
         return hashlib.md5(content.encode("utf-8")).hexdigest()
 
-
 def compute_hash(content: str, data_type: str = "json") -> str:
     if data_type == "xml":
         return stable_hash_xml(content)
     return stable_hash_json(content)
 
-
-# ---------- 缓存工具（不变） ----------
+# ================= 缓存工具 =================
 def load_cache():
     if not os.path.exists(CACHE_FILE):
         return {}
     with open(CACHE_FILE, "r", encoding="utf-8") as f:
         return json.load(f)
 
-
 def save_cache(cache_dict):
     os.makedirs(CACHE_DIR, exist_ok=True)
     with open(CACHE_FILE, "w", encoding="utf-8") as f:
         json.dump(cache_dict, f, indent=2)
 
-
 def add_cache_buster(url: str) -> str:
-    """加时间戳 + 随机数，绕过 CDN 缓存"""
     sep = "&" if "?" in url else "?"
     nonce = f"{int(time.time() * 1000)}_{uuid.uuid4().hex[:8]}"
     return f"{url}{sep}_nocache={nonce}"
 
-
-# ---------- 抓取核心：改用 subprocess 调用原生 curl ----------
+# ================= 核心抓取逻辑 =================
 def fetch_content(url, method, headers, body, api_name):
-    """
-    抓取内容；使用系统原生的 curl 绕过 Python requests 指纹拦截。
-    """
-    variants = [("with-buster", True), ("url-only", False)] if method == "GET" \
-               else [("url-only", False)]
+    variants = [("with-buster", True), ("url-only", False)] if method == "GET" else [("url-only", False)]
 
     for variant_name, use_buster in variants:
         for attempt in range(1, MAX_RETRIES + 1):
             req_url = add_cache_buster(url) if use_buster else url
             
+            # === 拦截深圳气象局请求，走 Cloudflare Worker 中转 ===
+            if "121.com.cn" in req_url:
+                # 将真实 URL 编码作为参数
+                encoded_target = urllib.parse.quote(req_url, safe='')
+                req_url = f"{CF_WORKER_URL}?target={encoded_target}"
+                # 注入密钥供 Worker 验证
+                headers["X-Relay-Secret"] = CF_WORKER_SECRET
+
             # 构建 curl 命令：-s静默 -L跟随重定向 --compressed解压
             cmd = ["curl", "-s", "-L", "--compressed"]
             
@@ -165,7 +146,7 @@ def fetch_content(url, method, headers, body, api_name):
             for k, v in headers.items():
                 cmd.extend(["-H", f"{k}: {v}"])
                 
-            # 处理 POST 请求
+            # 处理 POST（目前全是 GET，保留兼容）
             if method == "POST":
                 cmd.extend(["-X", "POST"])
                 if body is not None:
@@ -173,12 +154,12 @@ def fetch_content(url, method, headers, body, api_name):
                         cmd.extend(["-H", "Content-Type: application/json"])
                     cmd.extend(["-d", json.dumps(body)])
             
-            # 将 HTTP 状态码附加在输出末尾，用于后续切割判断
+            # 将 HTTP 状态码附加在输出末尾
             cmd.extend(["-w", "\n---CURL_HTTP_CODE:%{http_code}---"])
             cmd.append(req_url)
             
             try:
-                # 执行命令，超时控制
+                # 执行系统 curl
                 process = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', timeout=REQUEST_TIMEOUT)
                 
                 if process.returncode != 0:
@@ -201,7 +182,7 @@ def fetch_content(url, method, headers, body, api_name):
                 else:
                     content = output
                 
-                # 判断状态码（如果不是 2xx 说明失败了，比如 403/404/500）
+                # 判断状态码
                 if http_code and not http_code.startswith("2"):
                     print(f"[错误] {api_name} 返回 HTTP {http_code}（{variant_name} 第 {attempt}/{MAX_RETRIES} 次）", file=sys.stderr)
                     if attempt < MAX_RETRIES:
@@ -217,7 +198,6 @@ def fetch_content(url, method, headers, body, api_name):
                         continue
                     break
                 
-                # 成功拿到正常数据，直接返回正文
                 return content
 
             except subprocess.TimeoutExpired:
@@ -236,8 +216,7 @@ def fetch_content(url, method, headers, body, api_name):
     print(f"[错误] {api_name} 所有变体均失败", file=sys.stderr)
     return None
 
-
-# ---------- 抓取 + 存档（保持原样） ----------
+# ================= 抓取 + 存档 =================
 def fetch_and_save(api_name, api_config, cache):
     if isinstance(api_config, str):
         url = api_config
@@ -279,10 +258,14 @@ def fetch_and_save(api_name, api_config, cache):
     print(f"[存档] {filepath}")
     return True
 
-
 def main():
     cache = load_cache()
     any_updated = False
+    
+    # 如果你在本地测，确保环境变量 CF_WORKER_SECRET 是真的
+    if not CF_WORKER_SECRET or CF_WORKER_SECRET == "你的默认测试密码":
+        print("[提示] 正在使用默认测试密码，如果在 GitHub Actions 上运行请确保配置了 Secrets。")
+
     for api_name, api_config in APIS.items():
         if fetch_and_save(api_name, api_config, cache):
             any_updated = True
@@ -292,7 +275,6 @@ def main():
         print("检测到更新，已保存新文件并更新缓存。")
     else:
         print("所有 API 均无更新。")
-
 
 if __name__ == "__main__":
     main()
