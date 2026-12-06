@@ -10,10 +10,38 @@ import xml.etree.ElementTree as ET
 
 # ---------- 配置（保持原样） ----------
 APIS = {
-    "szWarn_all": "https://weather.121.com.cn/data_cache/szWeather/warn/szWarn_all.json",
-    "szAlarm": "https://weather.121.com.cn/data_cache/szWeather/alarm/szAlarm.json",
-    "szImportantTips": "https://weather.121.com.cn/data_cache/szWeather/szImportantTips.json",
-    "szWarnPre": "https://tf.121.com.cn/weather/typhoonWeb/lwsWarnpre.txt",
+    "szWarn_all": {
+        "url": "https://weather.121.com.cn/data_cache/szWeather/warn/szWarn_all.json",
+        "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Referer": "https://weather.sz.gov.cn/",
+            "Accept": "application/json, text/plain, */*",
+        },
+    },
+    "szAlarm": {
+        "url": "https://weather.121.com.cn/data_cache/szWeather/alarm/szAlarm.json",
+        "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Referer": "https://weather.sz.gov.cn/",
+            "Accept": "application/json, text/plain, */*",
+        },
+    },
+    "szImportantTips": {
+        "url": "https://weather.121.com.cn/data_cache/szWeather/szImportantTips.json",
+        "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Referer": "https://weather.sz.gov.cn/",
+            "Accept": "application/json, text/plain, */*",
+        },
+    },
+    "szWarnPre": {
+        "url": "https://tf.121.com.cn/weather/typhoonWeb/lwsWarnpre.txt",
+        "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Referer": "https://weather.sz.gov.cn/",
+            "Accept": "application/json, text/plain, */*",
+        },
+    },
     "hk_swt": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=swt&lang=sc",
     "mo_specInfo_xml":   {"url": "https://xml.dsmg.gov.mo/specInfo.xml",       "method": "GET", "type": "xml"},
     "mo_specInfo2_xml":  {"url": "https://xml.dsmg.gov.mo/specInfo2.xml",      "method": "GET", "type": "xml"},
