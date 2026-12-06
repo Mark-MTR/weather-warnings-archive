@@ -1,0 +1,84 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+content-length: 809
+set-cookie: acw_tc=2ff617a317965711112531242e88f9bc5bc1d899b98610b2fefc7b9eda;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff617a317965711112531242e88f9bc5bc1d899b98610b2fefc7b9eda;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Sun, 06 Dec 2026 15:31:51 GMT
+etag: "B5B6930265E1295E75A52640FDFFA9C5"
+last-modified: Sun, 06 Dec 2026 15:31:51 GMT
+set-cookie: acw_tc=2ff617a317965711112531242e88f9bc5bc1d899b98610b2fefc7b9eda;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff617a317965711112531242e88f9bc5bc1d899b98610b2fefc7b9eda;path=/;HttpOnly;Max-Age=3600
+vary: Origin
+via: ens-cache16.hk24[18,0,DP], ens-cache16.hk24[18,18,200-0,M], ens-cache24.hk24[21,0], ens-cache15.us22[635,0,DP], ens-cache15.us22[636,635,200-0,M], ens-cache15.us22[636,0]
+x-site-cache-status: MISS
+strict-transport-security: max-age=15552000
+x-oss-request-id: 6B157FE71C0FF73937261DBA
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 6225740742297175354
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545794
+x-oss-meta-ctime: 1796571111
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1796571111
+x-oss-meta-uid: 10001
+x-oss-version-id: CAEQ_gUYgYDAsaD3r5IaIiBiOGRlMjM3ZjhlNzY0NzcyOWNiZmM0OWZmNGM4MDdiMA--
+content-md5: tbaTAmXhKV51pSZA/f+pxQ==
+x-oss-server-time: 8
+timing-allow-origin: *
+eagleid: 2ff617a317965711112531242e, 2ff617a317965711112531242e, 2ff617a317965711112531242e
+req-cost-time: 34
+req-arrive-time: 1796571111764
+resp-start-time: 1796571111798
+x-envoy-upstream-service-time: 34
+ali-swift-global-savetime: 1796571111
+x-swift-savetime: Sun, 06 Dec 2026 15:31:51 GMT
+x-swift-cachetime: 60
+cache-control: max-age=60
+
+<?xml version="1.0" encoding="UTF-8"?>
+<tcprob>
+  <System>
+    <SysAuthor>SMG</SysAuthor>
+    <SysPubdate>2026-09-03 20:57 GMT+8</SysPubdate>
+    <SysSubmitdate/>
+    <SysInfo>
+      <version/>
+    </SysInfo>
+  </System>
+  <ReportInfo>
+    <ReportTitle/>
+    <ReportType>tc_prob_table</ReportType>
+    <ReportNo>TP-2026-003-016</ReportNo>
+    <ReportAmend/>
+    <RecordId>472</RecordId>
+  </ReportInfo>
+  <updatetime>2026-09-03 21:00</updatetime>
+  <Status>0</Status>
+  <Description>
+    <chinese/>
+    <english/>
+    <portuguese/>
+  </Description>
+  <SigUpdate/>
+  <info>
+    <table_title>
+      <chinese/>
+      <portuguese/>
+      <english/>
+    </table_title>
+    <name>
+      <chinese/>
+      <portuguese/>
+      <english/>
+    </name>
+    <grade/>
+    <smgid/>
+    <id/>
+  </info>
+  <tcwarn/>
+</tcprob>
