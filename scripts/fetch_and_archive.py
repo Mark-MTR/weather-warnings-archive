@@ -189,6 +189,10 @@ def fetch_content(url, method, headers, body, api_name):
                 # 判断状态码
                 if http_code and not http_code.startswith("2"):
                     print(f"[错误] {api_name} 返回 HTTP {http_code}（{variant_name} 第 {attempt}/{MAX_RETRIES} 次）", file=sys.stderr)
+                    
+                    # 新增下面这一行，打印出服务器返回的详细内容
+                    print(f"[详细报错内容] {content[:200]}", file=sys.stderr) 
+                    
                     if attempt < MAX_RETRIES:
                         time.sleep(RETRY_BACKOFF * attempt)
                         continue
