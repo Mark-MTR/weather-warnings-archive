@@ -127,40 +127,56 @@ def add_cache_buster(url: str) -> str:
 def fetch_content(url, method, headers, body, api_name):
     variants = [("with-buster", True), ("url-only", False)] if method == "GET" else [("url-only", False)]
 
-    # === 防呆处理：清理 Worker URL 的空格，并强制补全 https:// ===
-    worker_url = CF_WORKER_URL.strip()
+    worker_url = CF_WORKER_URL.strip() if CF_WORKER_URL else ""
+    worker_secret = CF_WORKER_SECRET.strip() if CF_WORKER_SECRET else ""
+    
+    if not worker_url:
+        print(f"[致命错误] CF_WORKER_URL 未配置！", file=sys.stderr)
+        return None
     if not worker_url.startswith("http"):
         worker_url = "https://" + worker_url
+    base_url = worker_url.rstrip("/")
 
     for variant_name, use_buster in variants:
         for attempt in range(1, MAX_RETRIES + 1):
             req_url = add_cache_buster(url) if use_buster else url
-            
-            # === 拦截深圳气象局请求，走 Cloudflare Worker 中转 ===
-            if "121.com.cn" in req_url:
-                encoded_target = urllib.parse.quote(req_url, safe='')
-                # 确保 URL 结尾只有一个斜杠
-                base_url = worker_url.rstrip("/")
-                req_url = f"{base_url}/?target={encoded_target}"
-                headers["X-Relay-Secret"] = CF_WORKER_SECRET.strip()
+            is_cf_worker = False
 
-            # 【调试打印】把最终拼接出来的 URL 打印出来，方便排查
+            # === 拦截深圳气象局请求 ===
+            if "121.com.cn" in req_url:
+                is_cf_worker = True
+                target_url_for_worker = req_url
+                req_url = f"{base_url}/"
+                # 不用再往 headers 加密钥了，待会放在 body 里
+                headers.pop("X-Relay-Secret", None)
+
             print(f"[调试] {api_name} 实际请求 URL: {req_url}")
 
             # 构建 curl 命令
-            cmd = ["curl", "-s", "-L", "--compressed"]
-            for k, v in headers.items():
-                cmd.extend(["-H", f"{k}: {v}"])
-                
-            if method == "POST":
-                cmd.extend(["-X", "POST"])
-                if body is not None:
-                    if not any(k.lower() == 'content-type' for k in headers):
-                        cmd.extend(["-H", "Content-Type: application/json"])
-                    cmd.extend(["-d", json.dumps(body)])
+            cmd = ["curl", "-s", "-S", "-L", "--compressed", "-i"]
             
+            # 如果是走 Cloudflare Worker，改为 POST 并发送 JSON
+            if is_cf_worker:
+                cmd.extend(["-X", "POST"])
+                cmd.extend(["-H", "Content-Type: application/json"])
+                payload = json.dumps({"target": target_url_for_worker, "secret": worker_secret})
+                cmd.extend(["-d", payload])
+            else:
+                # 原本的普通 GET 请求逻辑
+                for k, v in headers.items():
+                    cmd.extend(["-H", f"{k}: {v}"])
+                if method == "POST":
+                    cmd.extend(["-X", "POST"])
+                    if body is not None:
+                        if not any(k.lower() == 'content-type' for k in headers):
+                            cmd.extend(["-H", "Content-Type: application/json"])
+                        cmd.extend(["-d", json.dumps(body)])
+            
+            # 附加 HTTP 状态码
             cmd.extend(["-w", "\n---CURL_HTTP_CODE:%{http_code}---"])
             cmd.append(req_url)
+            
+            # 后面的解析逻辑保持不变 ...
             
             try:
                 process = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', timeout=REQUEST_TIMEOUT)
