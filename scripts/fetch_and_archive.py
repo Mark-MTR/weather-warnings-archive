@@ -4,8 +4,8 @@ import os
 import sys
 import time
 import uuid
+import subprocess  # 新增：调用系统原生命令
 from datetime import datetime
-import requests
 import xml.etree.ElementTree as ET
 
 # ---------- 配置（保持原样） ----------
@@ -80,17 +80,6 @@ REQUEST_TIMEOUT = 30
 MAX_RETRIES = 3          # 每个变体最多尝试次数
 RETRY_BACKOFF = 2        # 重试退避基数（秒）
 
-# 常见缓存命中的响应头
-_CACHE_HIT_HEADERS = [
-    ("X-Cache",          lambda v: "hit" in v.lower()),
-    ("X-Cache-Status",   lambda v: "hit" in v.lower()),
-    ("CF-Cache-Status",  lambda v: v.lower() in {"hit", "stale", "revalidated"}),
-    ("X-Proxy-Cache",    lambda v: "hit" in v.lower()),
-    ("X-Varnish-Cache",  lambda v: "hit" in v.lower()),
-    ("X-CDN-Cache",      lambda v: "hit" in v.lower()),
-    ("X-Fastly-Cache",   lambda v: "hit" in v.lower()),
-]
-
 
 # ---------- 哈希（不变） ----------
 def stable_hash_json(content: str) -> str:
@@ -150,23 +139,6 @@ def save_cache(cache_dict):
         json.dump(cache_dict, f, indent=2)
 
 
-# ---------- 防缓存核心 ----------
-def is_cache_hit(resp):
-    """判断响应是否疑似来自缓存"""
-    age = resp.headers.get("Age")
-    if age:
-        try:
-            if int(age) > 0:
-                return True, f"Age={age}"
-        except ValueError:
-            pass
-    for header, checker in _CACHE_HIT_HEADERS:
-        v = resp.headers.get(header)
-        if v and checker(v):
-            return True, f"{header}={v}"
-    return False, ""
-
-
 def add_cache_buster(url: str) -> str:
     """加时间戳 + 随机数，绕过 CDN 缓存"""
     sep = "&" if "?" in url else "?"
@@ -174,63 +146,98 @@ def add_cache_buster(url: str) -> str:
     return f"{url}{sep}_nocache={nonce}"
 
 
+# ---------- 抓取核心：改用 subprocess 调用原生 curl ----------
 def fetch_content(url, method, headers, body, api_name):
     """
-    抓取内容；带缓存检测、指数退避重试，以及对未知查询参数敏感 API 的回退。
-    返回 str 或 None。
+    抓取内容；使用系统原生的 curl 绕过 Python requests 指纹拦截。
     """
-    # GET 优先带 cache-buster；失败回退到原始 URL（仅靠请求头）
-    # POST 不改 URL（避免破坏 API 语义），仅靠请求头 + 重试
     variants = [("with-buster", True), ("url-only", False)] if method == "GET" \
                else [("url-only", False)]
 
     for variant_name, use_buster in variants:
         for attempt in range(1, MAX_RETRIES + 1):
             req_url = add_cache_buster(url) if use_buster else url
+            
+            # 构建 curl 命令：-s静默 -L跟随重定向 --compressed解压
+            cmd = ["curl", "-s", "-L", "--compressed"]
+            
+            # 注入请求头
+            for k, v in headers.items():
+                cmd.extend(["-H", f"{k}: {v}"])
+                
+            # 处理 POST 请求
+            if method == "POST":
+                cmd.extend(["-X", "POST"])
+                if body is not None:
+                    if not any(k.lower() == 'content-type' for k in headers):
+                        cmd.extend(["-H", "Content-Type: application/json"])
+                    cmd.extend(["-d", json.dumps(body)])
+            
+            # 将 HTTP 状态码附加在输出末尾，用于后续切割判断
+            cmd.extend(["-w", "\n---CURL_HTTP_CODE:%{http_code}---"])
+            cmd.append(req_url)
+            
             try:
-                if method == "GET":
-                    resp = requests.get(req_url, headers=headers, timeout=REQUEST_TIMEOUT)
-                elif method == "POST":
-                    if body is not None:
-                        resp = requests.post(req_url, headers=headers, json=body, timeout=REQUEST_TIMEOUT)
-                    else:
-                        resp = requests.post(req_url, headers=headers, timeout=REQUEST_TIMEOUT)
+                # 执行命令，超时控制
+                process = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', timeout=REQUEST_TIMEOUT)
+                
+                if process.returncode != 0:
+                    err = process.stderr.strip()
+                    print(f"[错误] {api_name} 抓取失败（{variant_name} 第 {attempt}/{MAX_RETRIES} 次）: curl 退出码 {process.returncode} {err}", file=sys.stderr)
+                    if attempt < MAX_RETRIES:
+                        time.sleep(RETRY_BACKOFF * attempt)
+                        continue
+                    break
+                
+                output = process.stdout
+                http_code = ""
+                
+                # 分离 HTTP 状态码和正文
+                if "---CURL_HTTP_CODE:" in output:
+                    content, code_part = output.rsplit("---CURL_HTTP_CODE:", 1)
+                    http_code = code_part.replace("-", "").strip()
+                    if content.endswith("\n"):
+                        content = content[:-1]
                 else:
-                    print(f"[错误] 不支持的方法 {method}，跳过 {api_name}", file=sys.stderr)
-                    return None
-                resp.raise_for_status()
-            except Exception as e:
-                print(f"[错误] {api_name} 抓取失败（{variant_name} 第 {attempt}/{MAX_RETRIES} 次）: {e}",
-                      file=sys.stderr)
+                    content = output
+                
+                # 判断状态码（如果不是 2xx 说明失败了，比如 403/404/500）
+                if http_code and not http_code.startswith("2"):
+                    print(f"[错误] {api_name} 返回 HTTP {http_code}（{variant_name} 第 {attempt}/{MAX_RETRIES} 次）", file=sys.stderr)
+                    if attempt < MAX_RETRIES:
+                        time.sleep(RETRY_BACKOFF * attempt)
+                        continue
+                    break
+                
+                # 空内容检测
+                if not content or not content.strip():
+                    print(f"[警告] {api_name} 返回空内容（{variant_name} 第 {attempt} 次）")
+                    if attempt < MAX_RETRIES:
+                        time.sleep(RETRY_BACKOFF * attempt)
+                        continue
+                    break
+                
+                # 成功拿到正常数据，直接返回正文
+                return content
+
+            except subprocess.TimeoutExpired:
+                print(f"[错误] {api_name} 请求超时（{variant_name} 第 {attempt}/{MAX_RETRIES} 次）", file=sys.stderr)
                 if attempt < MAX_RETRIES:
                     time.sleep(RETRY_BACKOFF * attempt)
                     continue
-                break  # 换下一个 variant
-
-            # 空内容视为异常
-            if not resp.text or not resp.text.strip():
-                print(f"[警告] {api_name} 返回空内容（{variant_name} 第 {attempt} 次）")
+                break
+            except Exception as e:
+                print(f"[错误] {api_name} 抓取异常 {e}（{variant_name} 第 {attempt}/{MAX_RETRIES} 次）", file=sys.stderr)
                 if attempt < MAX_RETRIES:
                     time.sleep(RETRY_BACKOFF * attempt)
                     continue
                 break
 
-            hit, reason = is_cache_hit(resp)
-            if hit:
-                if attempt < MAX_RETRIES:
-                    print(f"[缓存] {api_name} 疑似命中（{reason}），{variant_name} 第 {attempt} 次，重试...")
-                    time.sleep(RETRY_BACKOFF * attempt)
-                    continue
-                else:
-                    print(f"[警告] {api_name} 第 {MAX_RETRIES} 次仍疑似缓存命中（{reason}），采用当前响应")
-
-            return resp.text
-
     print(f"[错误] {api_name} 所有变体均失败", file=sys.stderr)
     return None
 
 
-# ---------- 抓取 + 存档 ----------
+# ---------- 抓取 + 存档（保持原样） ----------
 def fetch_and_save(api_name, api_config, cache):
     if isinstance(api_config, str):
         url = api_config
