@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+content-length: 528
+set-cookie: acw_tc=2ff6169e17966803174661370e83de001db56b2df94aa9e48754e2ed64;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6169e17966803174661370e83de001db56b2df94aa9e48754e2ed64;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Mon, 07 Dec 2026 21:51:58 GMT
+etag: "B8E5C27977467C80FCC0411A18A00FED"
+last-modified: Tue, 10 Nov 2026 07:25:27 GMT
+vary: Origin
+via: ens-cache11.us27[831,0,DP], ens-cache11.us27[834,834,200-0,M], ens-cache10.us27[835,0]
+x-oss-request-id: 6B172A7EF27FBE3738EF3D89
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 17934466912125897090
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ.AUYgYCA7PmxkY4aIiBkOWIzZjUwN2I4ODM0NDI5YjBlYWU3ODczNzcwZDFhNw--
+content-md5: uOXCeXdGfID8wEEaGKAP7Q==
+x-oss-server-time: 4
+ali-swift-global-savetime: 1796680318
+x-site-cache-status: MISS
+x-swift-savetime: Mon, 07 Dec 2026 21:51:58 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 2ff6169e17966803174661370e
+
+{"updateTime":"2026-11-10 15:25:27","monsoonWarning":{"action":"NIL","slug":"monsoon","tcId":null,"smgId":null,"updatedAt":"2026-11-10 15:25","issuedAt":"2026-11-10 15:25","showDateTime":null,"signalChangeAt":null,"validFor":null,"status":0,"inforce":"","headmsg":null,"warncode":"","title":"现时没有强烈季候风信号（黑球）","misc":"","description":"现时没有季候风黑球警告。","iconUrl":"","tips":"","other":"","precautions":"","affectedAreasMacao":"","affectedAreasTaipa":"","affectedAreasColoane":""}}
