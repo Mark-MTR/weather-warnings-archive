@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+content-length: 532
+set-cookie: acw_tc=9b66a99c17966107286107311e189c3d1ca81e908f3fd23a53e93bb463;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b66a99c17966107286107311e189c3d1ca81e908f3fd23a53e93bb463;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Mon, 07 Dec 2026 02:32:08 GMT
+etag: "097ADB78B6BBB00A85B7FBA1A279A5E4"
+last-modified: Fri, 13 Nov 2026 21:30:17 GMT
+vary: Origin
+via: ens-cache1.us23[248,0,DP], ens-cache1.us23[248,248,200-0,M], ens-cache8.us23[256,0]
+x-oss-request-id: 6B161AA8FC567C3630DBA62F
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 2001902160642982741
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ.AUYgoCAtYSj244aIiA0MmRmNGU2Zjc0YWQ0YjdhYWZkMzAwYTFhNjJmNWVlYg--
+content-md5: CXrbeLa7sAqFt/uhonml5A==
+x-oss-server-time: 4
+ali-swift-global-savetime: 1796610728
+x-site-cache-status: MISS
+x-swift-savetime: Mon, 07 Dec 2026 02:32:08 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 9b66a99c17966107286107311e
+
+{"updateTime":"2026-11-14 05:30:17","rainstormWarning":{"status":0,"action":"NIL","slug":"rainstorm","tcId":null,"smgId":null,"updatedAt":"2026-11-14 05:30","issuedAt":"2026-11-14 05:30","showDateTime":"2026-11-14 05:30","signalChangeAt":null,"validFor":null,"inforce":"0","headmsg":null,"warncode":"NIL","title":"现时没有暴雨警告信号","misc":"","description":"现时没有暴雨警告信号。","iconUrl":"","tips":"","other":"","precautions":"","affectedAreasMacao":"","affectedAreasTaipa":"","affectedAreasColoane":""}}
