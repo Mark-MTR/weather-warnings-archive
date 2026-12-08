@@ -1,0 +1,28 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+set-cookie: acw_tc=2ff6169717967499245214491ea15f83b8fed5dd2d2dd9b7a149027279;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6169717967499245214491ea15f83b8fed5dd2d2dd9b7a149027279;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Tue, 08 Dec 2026 17:12:05 GMT
+last-modified: Tue, 08 Dec 2026 16:05:58 GMT
+vary: Accept-Encoding
+vary: Origin
+via: ens-cache9.us27[821,0,DP], ens-cache9.us27[824,825,200-0,M], ens-cache3.us27[825,0]
+x-oss-request-id: 6B183A65FE345035308C77EE
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 8764673207429606601
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgYCA.JTP2ZIaIiBkZGQwMmY2NGFiNTc0NDdjYjM4OGMxMjhkNzEyODkyOA--
+content-md5: Rtf7GnW+r4bsHneArWUJoA==
+x-oss-server-time: 41
+ali-swift-global-savetime: 1796749925
+x-site-cache-status: MISS
+x-swift-savetime: Tue, 08 Dec 2026 17:12:05 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 2ff6169717967499245214491e
+
+{"updateTime":"2026-12-09 00:05:58","specialAlert":[{"slug":"specialInfo2","updatedAt":"2026-12-09 00:05","validFor":"2026-12-09 00:05:00","signalChangeAt":null,"inforce":"","title":"特别天气信息","eventTitle":"特别天气信息","event":"气象局已发出特别天气信息","eventCode":"1-1","description":"受一道冷锋影响，预料本澳今日(12月9日)有薄雾及间中有骤雨，早上可能有雷暴，随后北风将会增强，晚间气温开始下降；预料周四至周六(10至12日)天气清凉及有雨，最低气温约摄氏14度，温度体感会较实际温度更低。请市民留意天气变化，适时添衣。","shortDescription":"","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/all_alert.png","tips":"","other":""},{"slug":"tempDropAlert","updatedAt":"2026-12-08 17:15","validFor":"2026-12-08 17:15:00","signalChangeAt":null,"inforce":"3","title":"降温提示","eventTitle":"","event":"","eventCode":"","description":"预料本澳48小时内气温将大幅显著下降，请市民留意气温的急剧变化，及时添衣注意保暖。","shortDescription":"","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/tempdrop.png","tips":"","other":""}]}
