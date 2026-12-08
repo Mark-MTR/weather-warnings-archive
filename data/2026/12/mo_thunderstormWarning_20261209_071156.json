@@ -1,0 +1,28 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+set-cookie: acw_tc=9b6682aa17967715160273396e63c3621601ea62a1794e207d91e1513d;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b6682aa17967715160273396e63c3621601ea62a1794e207d91e1513d;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Tue, 08 Dec 2026 23:11:56 GMT
+last-modified: Tue, 08 Dec 2026 21:14:34 GMT
+vary: Accept-Encoding
+vary: Origin
+via: ens-cache23.us37[215,0,DP], ens-cache23.us37[215,215,200-0,M], ens-cache22.us37[217,0]
+x-oss-request-id: 6B188EBC6AC5903937CEE44F
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 10134954661679079660
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgYCA75yE3pIaIiBlZGU5NDMzZjAxY2U0NjRmOTJjNzNjZGJmYzI5YmI2NQ--
+content-md5: ordm8UxVUn/J46S7cpCkRA==
+x-oss-server-time: 6
+ali-swift-global-savetime: 1796771516
+x-site-cache-status: MISS
+x-swift-savetime: Tue, 08 Dec 2026 23:11:56 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 9b6682aa17967715160273396e
+
+{"updateTime":"2026-12-09 05:14:34","thunderstormWarning":{"status":1,"action":"INFORCE","slug":"thunderstorm","tcId":null,"smgId":null,"updatedAt":"2026-12-09 05:15","issuedAt":"2026-12-09 05:15","showDateTime":"2026-12-09 03:05","signalChangeAt":"2026-12-09 03:05","validFor":null,"inforce":"","headmsg":null,"warncode":"","title":"雷暴警告信号","misc":"","description":"雷暴警告信号仍然生效。(2026-12-09 05:15更新)\n有效时间延长至 2026年12月09日07时30分。  公众应尽量避免户外活动，并提防强烈阵风可能造成的破坏和对驾驶安全的影响。","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/thunderstorm.png","tips":"","other":"（1）逗留在安全的室内场所，避免进行户外活动；\n（2）提防强烈阵风可能造成的破坏及注意驾驶安全；\n（3）切勿停留在空旷地区、高地、大树或电线杆旁；\n（4）远离金属、湿濡或任何容易引致触电的物件；\n（5）远离可能被强烈阵风或龙卷风吹起的物件；\n（6）避免海上活动，船只应提防受到强烈阵风或水龙卷袭击；\n（7）留意最新的天气消息；\n（8）如出现冰雹或龙卷风时，应立即躲入坚固的建筑物内，远离玻璃门窗并蹲伏在地上用手或厚垫保护头部；\n（9）采取必要措施以确保可能受雷暴影响的场所和金属设施（例如：桅杆、起重机、金属梯子、棚架、广告招牌等）之安全；\n（10）因强烈阵风可能会造成工程机械不稳定，暂停需使用工程机械（尤其起重机）的所有活动；\n（11）暂停户外挖掘等工程。","precautions":"","affectedAreasMacao":"","affectedAreasTaipa":"","affectedAreasColoane":""}}
