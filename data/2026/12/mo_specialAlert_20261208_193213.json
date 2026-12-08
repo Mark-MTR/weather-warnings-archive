@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+content-length: 493
+set-cookie: acw_tc=0830559e17967295327724948e6518a19d041a062f050f75972653346a;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=0830559e17967295327724948e6518a19d041a062f050f75972653346a;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Tue, 08 Dec 2026 11:32:13 GMT
+etag: "1592DD2CA667507A4F63FC09BBDF5B3A"
+last-modified: Tue, 08 Dec 2026 09:11:38 GMT
+vary: Origin
+via: ens-cache9.us24[800,0,DP], ens-cache9.us24[803,804,200-0,M], ens-cache10.us24[805,0]
+x-oss-request-id: 6B17EABD1F197839372ED34E
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 6973473179087448987
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgYCA1L7Y05IaIiAxZDg5NGY0NmQ4ZWY0N2E2YTFmMzcxYzRhN2M2MDcwMA--
+content-md5: FZLdLKZnUHpPY/wJu99bOg==
+x-oss-server-time: 4
+ali-swift-global-savetime: 1796729533
+x-site-cache-status: MISS
+x-swift-savetime: Tue, 08 Dec 2026 11:32:13 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 0830559e17967295327724948e
+
+{"updateTime":"2026-12-08 17:11:38","specialAlert":[{"slug":"tempDropAlert","updatedAt":"2026-12-08 17:15","validFor":"2026-12-08 17:15:00","signalChangeAt":null,"inforce":"3","title":"降温提示","eventTitle":"","event":"","eventCode":"","description":"预料本澳48小时内气温将大幅显著下降，请市民留意气温的急剧变化，及时添衣注意保暖。","shortDescription":"","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/tempdrop.png","tips":"","other":""}]}
