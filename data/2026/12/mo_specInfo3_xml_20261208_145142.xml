@@ -1,0 +1,82 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+content-length: 415
+set-cookie: acw_tc=9b66829817967127026228831e6cea948205cc7be51924cf2f66b57bd1;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b66829817967127026228831e6cea948205cc7be51924cf2f66b57bd1;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Tue, 08 Dec 2026 06:51:42 GMT
+last-modified: Tue, 08 Dec 2026 06:51:41 GMT
+set-cookie: acw_tc=9b66829817967127026228831e6cea948205cc7be51924cf2f66b57bd1;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b66829817967127026228831e6cea948205cc7be51924cf2f66b57bd1;path=/;HttpOnly;Max-Age=3600
+vary: Accept-Encoding,Origin
+via: ens-cache2.mo10[11,0,DP], ens-cache2.mo10[11,11,200-0,M], ens-cache2.mo10[12,0], ens-cache10.us37[241,0,DP], ens-cache10.us37[241,241,200-0,M], ens-cache4.us37[242,0]
+x-site-cache-status: MISS
+strict-transport-security: max-age=15552000
+x-oss-request-id: 6B17A8FE2A8AB23033171650
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 2434769488179645241
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545796
+x-oss-meta-ctime: 1796712701
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1796712701
+x-oss-meta-uid: 10001
+x-oss-version-id: CAEQ_gUYgYCA4ZzY0ZIaIiAxOWM1OGYzM2FiZjY0NDY1OWIxMWM4YTM5OWZkNjc0OA--
+content-md5: RWAyrvBsqe/dIoBJwn1EYg==
+x-oss-server-time: 6
+timing-allow-origin: *
+eagleid: 9b66829817967127026228831e, 9b66829817967127026228831e, 9b66829817967127026228831e
+req-cost-time: 17
+req-arrive-time: 1796712702712
+resp-start-time: 1796712702730
+x-envoy-upstream-service-time: 17
+ali-swift-global-savetime: 1796712702
+x-swift-savetime: Tue, 08 Dec 2026 06:51:42 GMT
+x-swift-cachetime: 60
+cache-control: max-age=60
+
+<?xml version="1.0" encoding="utf-8"?>
+<SpecialInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" SpecType="3">
+  <System>
+    <SysAuthor>SMG-CPT</SysAuthor>
+    <SysPubdate>2026-07-25 18:40 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <SpecialInfoReport>
+      <Inforce>0</Inforce>
+      <wx_group_push></wx_group_push>
+      <ValidFor>2026-07-25 18:40</ValidFor>
+      <ExpireIn Unit="Hour"/>
+      <Title>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+      </Title>
+      <Event>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+        <SigUpdate>0</SigUpdate>
+        <Icon></Icon>
+      </Event>
+      <Description>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+        <Chinese_feed></Chinese_feed>
+        <Portuguese_feed></Portuguese_feed>
+        <English_feed></English_feed>
+      </Description>
+      <TTS>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+      </TTS>
+    </SpecialInfoReport>
+  </Custom>
+</SpecialInfo>
