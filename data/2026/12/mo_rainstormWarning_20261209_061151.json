@@ -1,0 +1,28 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+set-cookie: acw_tc=2ff6179817967679117758362e927889c7474947b4247ddfbad2baec83;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6179817967679117758362e927889c7474947b4247ddfbad2baec83;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Tue, 08 Dec 2026 22:11:51 GMT
+last-modified: Tue, 08 Dec 2026 21:59:23 GMT
+vary: Accept-Encoding
+vary: Origin
+via: ens-cache10.us22[165,0,DP], ens-cache10.us22[165,165,200-0,M], ens-cache4.us22[174,0]
+x-oss-request-id: 6B1880A7F4962B3934E09C89
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 3834346023249542041
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgYDAoKXW3pIaIiA2NDY1OGEwNmU2MzM0ZWFjYTU1Zjc2ZTBkYTA4NjdhMA--
+content-md5: 3ufZ5zloUH0NoiZhbo65tQ==
+x-oss-server-time: 7
+ali-swift-global-savetime: 1796767911
+x-site-cache-status: MISS
+x-swift-savetime: Tue, 08 Dec 2026 22:11:51 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 2ff6179817967679117758362e
+
+{"updateTime":"2026-12-09 05:59:23","rainstormWarning":{"status":1,"action":"INFORCE","slug":"rainstorm","tcId":null,"smgId":null,"updatedAt":"2026-12-09 06:00","issuedAt":"2026-12-09 06:00","showDateTime":"2026-12-09 04:23","signalChangeAt":null,"validFor":null,"inforce":"Yellow","headmsg":null,"warncode":"Yellow","title":"黄色暴雨警告信号","misc":"","description":"黄色暴雨警告信号仍然生效。(2026年12月09日06时00分 更新)\n预料雨势将会增强。低洼地区有水浸。","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/yellowrain.png","tips":"请市民注意出行安全，并密切留意天气及教育主管部门最新消息。","other":"（1）准备适当的预防措施，防范因暴雨而造成的灾害；\n（2）避免在水浸地区进行活动；\n（3）留意最新的天气消息及水浸资讯，以调整户外活动的安排；\n（4）留意道路交通资讯；\n（5）学校、家长及学生应留意教育主管部门发出的最新消息。","precautions":"","affectedAreasMacao":"","affectedAreasTaipa":"","affectedAreasColoane":""}}
