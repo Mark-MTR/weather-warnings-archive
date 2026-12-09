@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+content-length: 394
+set-cookie: acw_tc=9b66829f17967811160437673e8dd96e8e2a625599a47a9e7cf0f88821;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b66829f17967811160437673e8dd96e8e2a625599a47a9e7cf0f88821;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Wed, 09 Dec 2026 01:51:56 GMT
+last-modified: Wed, 09 Dec 2026 01:41:22 GMT
+vary: Accept-Encoding
+vary: Origin
+via: ens-cache9.us37[247,0,DP], ens-cache9.us37[248,248,200-0,M], ens-cache11.us37[250,0]
+x-oss-request-id: 6B18B43C2A8AB2353634E299
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 842772049155967518
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgYCAjOHs4ZIaIiAyMmU5ZWUwMWIyYjI0YzhiYTg2NjMyZGNkOGFhZjJiMQ--
+content-md5: 8Hx3c9uTdD57YbC54tns4Q==
+x-oss-server-time: 23
+ali-swift-global-savetime: 1796781116
+x-site-cache-status: MISS
+x-swift-savetime: Wed, 09 Dec 2026 01:51:56 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 9b66829f17967811160437673e
+
+{"updateTime":"2026-12-09 09:41:22","invalidWarning":[{"slug":"rainstorm","tcId":null,"smgId":null,"updatedAt":"2026-12-09 09:40","issuedAt":"2026-12-09 09:40","showDateTime":"2026-12-09 09:40","signalChangeAt":null,"validFor":null,"status":2,"inforce":"-","headmsg":null,"warncode":"NIL","title":"暴雨警告信号","misc":"","description":"所有暴雨警告信号于 2026年12月09日09时40分 取消。\n","iconUrl":"","tips":"","other":"","precautions":"","affectedAreasMacao":"","affectedAreasTaipa":"","affectedAreasColoane":""},{"slug":"thunderstorm","tcId":null,"smgId":null,"updatedAt":"2026-12-09 09:40","issuedAt":"2026-12-09 09:40","showDateTime":"2026-12-09 09:40","signalChangeAt":"2026-12-09 09:40","validFor":null,"status":2,"inforce":"","headmsg":null,"warncode":"","title":"雷暴警告信号","misc":"","description":"雷暴警告信号于2026年12月09日09时40分取消。 ","iconUrl":"","tips":"","other":"","precautions":"","affectedAreasMacao":"","affectedAreasTaipa":"","affectedAreasColoane":""}]}
