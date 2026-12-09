@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+content-length: 667
+set-cookie: acw_tc=2ff6169f17968603153013505e5dd3a14b20814eafd23698c409679e73;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6169f17968603153013505e5dd3a14b20814eafd23698c409679e73;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Wed, 09 Dec 2026 23:51:55 GMT
+last-modified: Wed, 09 Dec 2026 23:02:01 GMT
+vary: Accept-Encoding
+vary: Origin
+via: ens-cache6.us27[233,0,DP], ens-cache6.us27[233,233,200-0,M], ens-cache11.us27[234,0]
+x-oss-request-id: 6B19E99B34318D3834F9227A
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 10992411449058973867
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgYDAjteV9JIaIiA1ZGY5ODYxYWMwMTI0YjA0ODZkOGI5ZTY3MWZmY2EwOQ--
+content-md5: smWOEdg7NS7Zy3CqUISlmQ==
+x-oss-server-time: 19
+ali-swift-global-savetime: 1796860315
+x-site-cache-status: MISS
+x-swift-savetime: Wed, 09 Dec 2026 23:51:55 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 2ff6169f17968603153013505e
+
+{"updateTime":"2026-12-10 07:02:01","specialAlert":[{"slug":"specialInfo2","updatedAt":"2026-12-10 07:00","validFor":"2026-12-10 07:00:00","signalChangeAt":null,"inforce":"","title":"特别天气信息","eventTitle":"特别天气信息","event":"气象局已发出特别天气信息","eventCode":"1-1","description":"受东北季风及高空扰动共同影响下，预料本澳未来数日仍持续有雨，周四晚间至周五（10日至11日）雨势有时颇大，最低气温约摄氏14度，温度体感会较实际温度更低，天气相当清凉。请市民留意天气变化，适时添衣。","shortDescription":"","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/all_alert.png","tips":"","other":""},{"slug":"tempDropAlert","updatedAt":"2026-12-09 17:15","validFor":"2026-12-09 17:15:00","signalChangeAt":null,"inforce":"2","title":"降温提示","eventTitle":"","event":"","eventCode":"","description":"预料本澳24小时内气温将进一步显著下降，请市民留意气温的明显变化，及时添衣注意保暖。","shortDescription":"","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/tempdrop.png","tips":"","other":""}]}
