@@ -1,0 +1,15 @@
+HTTP/2 200 
+date: Wed, 09 Dec 2026 06:51:35 GMT
+content-type: application/json; charset=utf-8
+vary: Accept-Encoding
+access-control-allow-origin: *
+server: HKO
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: no-referrer-when-downgrade
+content-security-policy: default-src 'self'; frame-ancestors 'self';
+referrer-policy: no-referrer-when-downgrade
+content-encoding: gzip
+
+{"swt":[{"desc":"一道冷锋已横过广东沿岸，其相关的东北季候风会在未来一两日为本港带来持续多云有雨的天气，市区最低气温约16度，新界相当清凉。受高空扰动影响，星期五初时部分地区雨势较大。市民特别是进行户外活动的人士请留意天气变化，注意保暖，并关顾长者及慢性病患者。","updateTime":"2026-12-09T14:45:00+08:00"}]}
