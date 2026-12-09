@@ -1,0 +1,114 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+set-cookie: acw_tc=2ff6179f17968375204566860e3fe1f81f517365881a152e70536a2e47;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6179f17968375204566860e3fe1f81f517365881a152e70536a2e47;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Wed, 09 Dec 2026 17:32:01 GMT
+last-modified: Wed, 09 Dec 2026 17:31:29 GMT
+set-cookie: acw_tc=2ff6179f17968375204566860e3fe1f81f517365881a152e70536a2e47;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6179f17968375204566860e3fe1f81f517365881a152e70536a2e47;path=/;HttpOnly;Max-Age=3600
+vary: Accept-Encoding,Origin
+via: ens-cache5.mo10[18,0,DP], ens-cache5.mo10[18,17,200-0,M], ens-cache2.mo10[23,0], ens-cache11.us22[623,0,DP], ens-cache11.us22[625,625,200-0,M], ens-cache11.us22[626,0]
+x-site-cache-status: MISS
+strict-transport-security: max-age=15552000
+x-oss-request-id: 6B1990909B1BC939354B3F94
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 3064518515010156175
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545797
+x-oss-meta-ctime: 1796837488
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1796837488
+x-oss-meta-uid: 10001
+x-oss-version-id: CAEQ_gUYgYDAwLm475IaIiBmMTViOWY3MDE4OGU0OTUxYjdlNmNkMTQzNDNmZTJiOQ--
+content-md5: JgZ/xiIR220otu961jnYYQ==
+x-oss-server-time: 12
+timing-allow-origin: *
+eagleid: 2ff6179f17968375204566860e, 2ff6179f17968375204566860e, 2ff6179f17968375204566860e
+req-cost-time: 27
+req-arrive-time: 1796837520969
+resp-start-time: 1796837520997
+x-envoy-upstream-service-time: 27
+ali-swift-global-savetime: 1796837520
+x-swift-savetime: Wed, 09 Dec 2026 17:32:01 GMT
+x-swift-cachetime: 59
+cache-control: max-age=60
+
+<?xml version="1.0" encoding="UTF-8"?>
+<TempDropAlert xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <System>
+    <SysAuthor>SMG-DDI</SysAuthor>
+    <SysPubdate>2026-12-09 17:13:00 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <TempDropAlertReport>
+      <Status>1</Status>
+      <Inforce>2</Inforce>
+      <Telegram>1</Telegram>
+      <ValidFor>2026-12-09 17:15 GMT+8</ValidFor>
+      <Title>
+        <Chinese>降溫提示</Chinese>
+        <Portuguese>Alerta de descida de temperatura</Portuguese>
+        <English>Temperature Drop Alert</English>
+      </Title>
+      <Description>
+        <Chinese>預料本澳24小時內氣溫將進一步顯著下降，請市民留意氣溫的明顯變化，及時添衣注意保暖。 (於 2026年12月09日17時15分 更新)</Chinese>
+        <Portuguese>A DSMG prevê uma descida significativa e continuada da temperatura em Macau nas próximas 24 horas. Recomenda-se à população que preste atenção às alterações acentuadas nas temperaturas e se proteja contra o frio. ( Data de actualização: 2026-12-09 17H15 )</Portuguese>
+        <English>DSMG forecasts a futher significant drop in temperatures in Macao in the next 24 hours. The public is advised to pay attention to changes in temperature and adopt appropriate measures. ( Update Time: 2026-12-09 at 17H15 )</English>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+        <redirectURL>
+          <Chinese>/zh-hant/temperature-info?targetId=%E9%99%8D%E6%BA%AB%E6%8F%90%E7%A4%BA%E6%9C%8D%E5%8B%99</Chinese>
+          <English>/en/temperature-info?targetId=Temperature+Drop+Alert+Service</English>
+          <Portuguese>/pt/temperature-info?targetId=Serviço+de+alerta+de+descida+de+temperatura</Portuguese>
+        </redirectURL>
+      </Description>
+      <ShortDescription>
+        <Chinese>氣象局已發出降溫提示，預料本澳24小時內氣溫將進一步顯著下降，請市民留意氣溫的明顯變化並及時添衣。</Chinese>
+        <Portuguese>Foi emitido o Alerta de Descida de Temperatura. A DSMG prevê uma descida significativa e continuada da temperatura em Macau nas próximas 24 horas. Recomenda-se à população que preste atenção às alterações acentuadas nas temperaturas e se proteja contra o frio.</Portuguese>
+        <English>Temperature Drop Alert has been issued. DSMG forecasts a futher significant drop in temperatures in Macao in the next 24 hours. The public is advised to pay attention to changes in temperature and adopt appropriate measures.</English>
+      </ShortDescription>
+      <TTS>
+        <Chinese>氣象局已發出降溫提示，預料本澳24小時內氣溫將進一步顯著下降，請市民留意氣溫的明顯變化並及時添衣。</Chinese>
+        <Portuguese>Foi emitido o Alerta de Descida de Temperatura. A DSMG prevê uma descida significativa e continuada da temperatura em Macau nas próximas 24 horas. Recomenda-se à população que preste atenção às alterações acentuadas nas temperaturas e se proteja contra o frio.</Portuguese>
+        <English>Temperature Drop Alert has been issued. DSMG forecasts a futher significant drop in temperatures in Macao in the next 24 hours. The public is advised to pay attention to changes in temperature and adopt appropriate measures.</English>
+      </TTS>
+      <Icon>
+        <IconURL>https://cdn.dsmg.gov.mo/assets/icons/tempdrop.png</IconURL>
+      </Icon>
+    </TempDropAlertReport>
+    <Complementary>
+      <Tips>
+        <Chinese>建議公眾注意以下事項：
+1. 氣溫變化幅度大，適時預備可增添之衣物，避免著涼。
+2. 體質較弱者（尤其長者、幼兒、孕婦及長期病患），外出時應注意保暖。
+3. 氣溫驟降容易引發身體不適（例如呼吸道、關節、心臟、腸胃等），有需要可戴口罩，多喝溫水，並針對身體不同部位重點保暖。
+4. 降溫天氣常伴隨大風，患有呼吸系統疾病或體弱人士，應注意大風引起之揚塵，並留意空氣質量水平變化，適時調整出行。
+5. 降溫天氣常伴隨降雨，當大風加上多雲有雨的天氣，身體感受的溫度或會比實際氣溫更低，應關注最新天氣資訊。</Chinese>
+        <Portuguese>Recomenda-se ao público que preste atenção aos seguintes pontos:
+1. Recomenda-se que, devido à grande amplitude térmica e às flutuações de temperatura do ar, a população prepare roupas adicionais e se vista por camadas de modo a evitar o frio.
+2. Pessoas com uma constituição mais frágil (especialmente idosos, crianças, grávidas e doentes crónicos) devem agasalhar-se adequadamente ao sair de casa.
+3. A descida súbita de temperatura do ar pode causar desconforto físico (como problemas respiratórios, dores nas articulações, problemas cardíacos e perturbações gastrointestinais). Se necessário, use máscara, beba bastante água quente, e procure manter o corpo aquecido.
+4. A descida de temperatura é frequentemente acompanhada por ventos fortes. Pessoas com doenças respiratórias ou com uma constituição mais frágeis devem ter cuidado com a poeira levantada pelo vento, observar as alterações nos níveis de qualidade do ar e ajustar os seus planos de deslocação de acordo com a situação.
+5. A descida da temperatura é frequentemente acompanhada de chuva. Quando ventos fortes se combinam com condições meteorológicas de céu nublado e precipitação, a sensação térmica pode ser inferior à temperatura real. É fundamental manter-se atento às últimas informações meteorológicas.</Portuguese>
+        <English>The public is advised to pay attention to the following points:
+1. Due to the large fluctuation in temperature, it is advisable to prepare additional clothing to avoid catching a cold.
+2. Individuals with weaker constitutions (especially the elderly, young children, pregnant women, and those with chronic illnesses) should take precautions to stay warm when going outside.
+3. Sudden drops in temperature can easily lead to physical discomfort (such as respiratory issues, joint pain, heart problems and gastrointestinal issues). Wearing a mask if necessary. Drinking plenty of warm water, and keeping different parts of the body warm are recommended.
+4. It is often accompanied by strong winds when temperature drops. People with respiratory diseases or weak constitutions should be cautious of dust raised by the wind and pay attention to changes in air quality levels, adjusting their travel plans accordingly.
+5. It is often associated with rainfall when temperature drops. When strong winds combine with cloudy and rainy conditions, the perceived temperature may feel lower than the actual temperature, so it is important to stay updated on the latest weather information.</English>
+      </Tips>
+      <Other>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Other>
+    </Complementary>
+  </Custom>
+</TempDropAlert>
