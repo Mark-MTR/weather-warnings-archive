@@ -1,0 +1,15 @@
+HTTP/2 200 
+date: Wed, 09 Dec 2026 02:15:05 GMT
+content-type: application/json; charset=utf-8
+vary: Accept-Encoding
+access-control-allow-origin: *
+server: HKO
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: no-referrer-when-downgrade
+content-security-policy: default-src 'self'; frame-ancestors 'self';
+referrer-policy: no-referrer-when-downgrade
+content-encoding: gzip
+
+{"swt":[{"desc":"现时位于广东内陆的一道冷锋会在今日横过沿岸地区，届时本港会转吹东北风。预料今日雨势有时颇大及有几阵狂风雷暴。稍后气温会显著下降至晚上市区最低约20度，新界再低两三度。明日及星期五持续多云有雨，风势较大，市区最低气温约16度，新界相当清凉。市民特别是进行户外活动的人士请留意天气变化，注意保暖，并关顾长者及慢性病患者。","updateTime":"2026-12-09T06:26:00+08:00"}]}
