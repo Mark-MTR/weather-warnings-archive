@@ -1,0 +1,15 @@
+HTTP/2 200 
+date: Thu, 10 Dec 2026 17:32:11 GMT
+content-type: application/json; charset=utf-8
+vary: Accept-Encoding
+access-control-allow-origin: *
+server: HKO
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: no-referrer-when-downgrade
+content-security-policy: default-src 'self'; frame-ancestors 'self';
+referrer-policy: no-referrer-when-downgrade
+content-encoding: gzip
+
+{"swt":[{"desc":"受东北季候风及高空扰动影响，预料本港今日（12月11日）间中有骤雨，初时雨势有时较大，局部地区有雷暴。天气持续清凉，新界气温比市区再低两三度。市民今早出门前请留意最新的天气消息，而进行户外活动的人士亦请留意天气变化，注意保暖。","updateTime":"2026-12-11T00:00:00+08:00"}]}
