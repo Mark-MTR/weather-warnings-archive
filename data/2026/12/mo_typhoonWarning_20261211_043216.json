@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+content-length: 657
+set-cookie: acw_tc=9b6682a317969347354457517e074c30474ac7de08b14c8f7562bf93a5;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b6682a317969347354457517e074c30474ac7de08b14c8f7562bf93a5;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Thu, 10 Dec 2026 20:32:16 GMT
+etag: "6A6F06F7AFAA2572D0C9995BA4A2F494"
+last-modified: Mon, 09 Nov 2026 14:00:58 GMT
+vary: Origin
+via: ens-cache12.us37[842,0,DP], ens-cache12.us37[843,843,200-0,M], ens-cache15.us37[845,0]
+x-oss-request-id: 6B1B0C502E39073632EB5B06
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 1900585908598732207
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ.AUYgYCAybi5go4aIiAwMTQ3MDlkODQ4NzU0ZGY0Yjk0OTZlOTQ3ZjQ0M2I0Mg--
+content-md5: am8G96+qJXLQyZlbpKL0lA==
+x-oss-server-time: 6
+ali-swift-global-savetime: 1796934736
+x-site-cache-status: MISS
+x-swift-savetime: Thu, 10 Dec 2026 20:32:16 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 9b6682a317969347354457517e
+
+{"updateTime":"2026-11-09 22:00:58","typhoonWarning":{"updatedAt":"2026-09-03 23:00","issuedAt":"2026-09-03 23:00","showDateTime":null,"signalChangeAt":null,"issuedChangeAt":null,"smgId":"","tcId":"NIL","status":0,"inforce":"0","warncode":"NIL","sigUpdate":0,"iconUrl":"","imageUrl":"https://cdn.dsmg.gov.mo/uploads/dsmg/typhoon/track/ty_channel.gif","title":"热带气旋信号","description":"现时并没有热带气旋信号。","major":"现时并没有热带气旋信号。","minor":"","misc":"现时并没有热带气旋信号。","trackDescription":null,"signals":{"issuedAt":null,"tcSignal":null},"typhoonOverview":null,"tcProb":null,"ssProb":null}}

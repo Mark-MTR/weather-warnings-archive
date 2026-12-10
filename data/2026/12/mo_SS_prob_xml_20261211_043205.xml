@@ -1,0 +1,84 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+content-length: 880
+set-cookie: acw_tc=9b66829817969347245191487e3ce94086bee23dcfad2ddf6cf669a779;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b66829817969347245191487e3ce94086bee23dcfad2ddf6cf669a779;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Thu, 10 Dec 2026 20:32:05 GMT
+etag: "E873B8993B8BD4BCFBC677DE93EB990A"
+last-modified: Thu, 10 Dec 2026 20:31:43 GMT
+set-cookie: acw_tc=9b66829817969347245191487e3ce94086bee23dcfad2ddf6cf669a779;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b66829817969347245191487e3ce94086bee23dcfad2ddf6cf669a779;path=/;HttpOnly;Max-Age=3600
+vary: Origin
+via: ens-cache4.mo10[15,0,DP], ens-cache4.mo10[16,15,200-0,M], ens-cache9.mo10[17,0], ens-cache3.us37[921,0,DP], ens-cache3.us37[922,922,200-0,M], ens-cache4.us37[923,0]
+x-site-cache-status: MISS
+strict-transport-security: max-age=15552000
+x-oss-request-id: 6B1B0C4560F733373606A1E3
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 11877727915078699983
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545796
+x-oss-meta-ctime: 1796934703
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1796934703
+x-oss-meta-uid: 10001
+x-oss-version-id: CAEQ_gUYgYCAs5nPhpMaIiAwNDAyY2I0OTcwMjA0ZTczYjNhNGY5NjFiNTQxMDRiYQ--
+content-md5: 6HO4mTuL1Lz7xnfek+uZCg==
+x-oss-server-time: 9
+timing-allow-origin: *
+eagleid: 9b66829817969347245191487e, 9b66829817969347245191487e, 9b66829817969347245191487e
+req-cost-time: 20
+req-arrive-time: 1796934725285
+resp-start-time: 1796934725305
+x-envoy-upstream-service-time: 19
+ali-swift-global-savetime: 1796934725
+x-swift-savetime: Thu, 10 Dec 2026 20:32:05 GMT
+x-swift-cachetime: 60
+cache-control: max-age=60
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ssprob>
+  <System>
+    <SysAuthor>SMG</SysAuthor>
+    <SysPubdate>2026-09-01 10:56 GMT+8</SysPubdate>
+    <SysSubmitdate>2026-09-01 10:56 GMT+8</SysSubmitdate>
+    <SysInfo>
+      <version/>
+    </SysInfo>
+  </System>
+  <ReportInfo>
+    <ReportTitle>STORMSURGE</ReportTitle>
+    <ReportType>ss_prob_table</ReportType>
+    <ReportNo>SS-2026-003-004</ReportNo>
+    <ReportAmend/>
+    <RecordId>28</RecordId>
+  </ReportInfo>
+  <updatetime>2026-09-01 10:56</updatetime>
+  <Status>0</Status>
+  <Description>
+    <chinese/>
+    <english/>
+    <portuguese/>
+  </Description>
+  <SigUpdate>1</SigUpdate>
+  <info>
+    <table_title>
+      <chinese/>
+      <portuguese/>
+      <english/>
+    </table_title>
+    <name>
+      <chinese/>
+      <portuguese/>
+      <english/>
+    </name>
+    <grade/>
+    <smgid/>
+    <id/>
+  </info>
+  <sswarn/>
+</ssprob>
