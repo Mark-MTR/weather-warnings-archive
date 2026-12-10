@@ -1,0 +1,35 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json
+content-length: 539
+set-cookie: acw_tc=9b66829917969167487151171ee5857d2094ede55f3f648c4a20f54aba;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b66829917969167487151171ee5857d2094ede55f3f648c4a20f54aba;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Thu, 10 Dec 2026 15:32:29 GMT
+etag: "9113874F39AE25F77F3F9A26B548A5AA"
+last-modified: Fri, 06 Mar 2026 17:08:00 GMT
+vary: Origin
+via: ens-cache20.us37[829,0,DP], ens-cache20.us37[831,830,200-0,M], ens-cache5.us37[832,0]
+x-oss-request-id: 6B1AC60D056937303519F49C
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 5411510739288014183
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1772610913
+x-oss-meta-ctime: 1772816880
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1772816880
+x-oss-meta-uid: 10001
+x-oss-version-id: CAEQmwUYgYCA99S9kOYZIiA0NWQyMWJkZWExYWU0NGJlYTA4MDRiMTc3MWI4ZTg3Yg--
+content-md5: kROHTzmuJfd/P5omtUilqg==
+x-oss-server-time: 18
+ali-swift-global-savetime: 1796916749
+x-site-cache-status: MISS
+x-swift-savetime: Thu, 10 Dec 2026 15:32:29 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 9b66829917969167487151171e
+
+{"updateTime":"2026-03-07 01:08:00","tsunamiWarning":{"status":0,"action":"NIL","eq":"","correction":0,"slug":"tsunami","tcId":null,"smgId":null,"updatedAt":"2026-03-06 18:06","issuedAt":"2026-03-06 18:06","showDateTime":"2026-03-06 18:06","signalChangeAt":null,"validFor":null,"inforce":"0","headmsg":null,"warncode":"NIL","title":"海啸警告信号","misc":"","description":"现时没有海啸警告信号。","iconUrl":"","tips":"","other":"","precautions":"","affectedAreasMacao":"","affectedAreasTaipa":"","affectedAreasColoane":""}}
