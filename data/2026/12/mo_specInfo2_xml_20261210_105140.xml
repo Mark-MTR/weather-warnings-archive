@@ -1,0 +1,82 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+set-cookie: acw_tc=2ff6149c17968711000407155efaa8493c2e2b641178470bc15770f7c9;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6149c17968711000407155efaa8493c2e2b641178470bc15770f7c9;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Thu, 10 Dec 2026 02:51:40 GMT
+last-modified: Thu, 10 Dec 2026 02:51:24 GMT
+set-cookie: acw_tc=2ff6149c17968711000407155efaa8493c2e2b641178470bc15770f7c9;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6149c17968711000407155efaa8493c2e2b641178470bc15770f7c9;path=/;HttpOnly;Max-Age=3600
+vary: Accept-Encoding,Origin
+via: ens-cache5.mo10[12,0,DP], ens-cache5.mo10[13,12,200-0,M], ens-cache8.mo10[14,0], ens-cache3.us25[753,0,DP], ens-cache3.us25[753,753,200-0,M], ens-cache8.us25[754,0]
+x-site-cache-status: MISS
+strict-transport-security: max-age=15552000
+x-oss-request-id: 6B1A13BCE555C9343785E3BE
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 9508392938824068444
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545797
+x-oss-meta-ctime: 1796871084
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1796871084
+x-oss-meta-uid: 10001
+x-oss-version-id: CAEQ_gUYgYDAmti595IaIiBkYzRkZThlMDEzMTM0MjQwOGI0ODIwZTFlODBlNGNkNw--
+content-md5: 5+hBsEPbER37e2Gtdj43Pw==
+x-oss-server-time: 6
+timing-allow-origin: *
+eagleid: 2ff6149c17968711000407155e, 2ff6149c17968711000407155e, 2ff6149c17968711000407155e
+req-cost-time: 18
+req-arrive-time: 1796871100658
+resp-start-time: 1796871100676
+x-envoy-upstream-service-time: 17
+ali-swift-global-savetime: 1796871100
+x-swift-savetime: Thu, 10 Dec 2026 02:51:40 GMT
+x-swift-cachetime: 60
+cache-control: max-age=60
+
+<?xml version="1.0" encoding="utf-8"?>
+<SpecialInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" SpecType="2">
+  <System>
+    <SysAuthor>SMG-CPT</SysAuthor>
+    <SysPubdate>2026-12-10 07:01 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <SpecialInfoReport>
+      <Inforce>1</Inforce>
+      <wx_group_push>default</wx_group_push>
+      <ValidFor>2026-12-10 07:00</ValidFor>
+      <ExpireIn Unit="Hour"/>
+      <Title>
+        <Chinese>特別天氣信息</Chinese>
+        <Portuguese>Informação meteorológica especial</Portuguese>
+        <English>Special Weather Information</English>
+      </Title>
+      <Event>
+        <Chinese>氣象局已發出特別天氣信息</Chinese>
+        <Portuguese>Foi emitido um aviso meteorológico especial.</Portuguese>
+        <English>The special weather advisory has been issued.</English>
+        <Code>1-1</Code>
+        <SigUpdate>0</SigUpdate>
+        <Icon></Icon>
+      </Event>
+      <Description>
+        <Chinese>受東北季風及高空擾動共同影響下，預料本澳未來數日仍持續有雨，週四晚間至週五（10日至11日）雨勢有時頗大，最低氣溫約攝氏14度，溫度體感會較實際溫度更低，天氣相當清涼。請市民留意天氣變化，適時添衣。(於 2026年12月10日07時00分 更新)</Chinese>
+        <Portuguese>Sob a influência conjunta de uma monção de nordeste e de uma perturbação em altitude, prevê-se que a chuva continue em Macau nos próximos dias. Entre a noite de quinta-feira e sexta-feira (dias 10 e 11), a precipitação poderá ser por vezes forte, com a temperatura mínima a rondar os 14 graus Celsius. A sensação térmica será inferior à temperatura real, pelo que o tempo vai fazer-se sentir bastante fresco. Apela-se à população para que esteja atenta às alterações meteorológicas e se proteja contra o frio.( Data de actualização: 2026-12-10 07H00 )</Portuguese>
+        <English>Under the influence of the northeast monsoon and an upper-air disturbance, continuous rainfall is expected in Macao over the next few days. From Thursday night to Friday (December 10 to 11), showers will be heavy at times, and the weather is expected to be rather cool with a minimum temperature around 14°C and the apparent temperature will be lower than the actual temperature. The public is advised to pay attention to the weather changes and take appropriate measures.( Update Time: 2026-12-10 07H00 )</English>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+      </Description>
+      <TTS>
+        <Chinese>受東北季風及高空擾動共同影響下，預料本澳未來數日仍持續有雨，週四晚間至週五（10日至11日）雨勢有時頗大，最低氣溫約攝氏14度，溫度體感會較實際溫度更低，天氣相當清涼。請市民留意天氣變化，適時添衣。(於 2026年12月10日07時00分 更新)</Chinese>
+        <Portuguese>Sob a influência conjunta de uma monção de nordeste e de uma perturbação em altitude, prevê-se que a chuva continue em Macau nos próximos dias. Entre a noite de quinta-feira e sexta-feira (dias 10 e 11), a precipitação poderá ser por vezes forte, com a temperatura mínima a rondar os 14 graus Celsius. A sensação térmica será inferior à temperatura real, pelo que o tempo vai fazer-se sentir bastante fresco. Apela-se à população para que esteja atenta às alterações meteorológicas e se proteja contra o frio.( Data de actualização: 2026-12-10 07H00 )</Portuguese>
+        <English>Under the influence of the northeast monsoon and an upper-air disturbance, continuous rainfall is expected in Macao over the next few days. From Thursday night to Friday (December 10 to 11), showers will be heavy at times, and the weather is expected to be rather cool with a minimum temperature around 14°C and the apparent temperature will be lower than the actual temperature. The public is advised to pay attention to the weather changes and take appropriate measures.( Update Time: 2026-12-10 07H00 )</English>
+      </TTS>
+    </SpecialInfoReport>
+  </Custom>
+</SpecialInfo>
