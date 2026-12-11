@@ -1,0 +1,75 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+content-length: 928
+set-cookie: acw_tc=2ff6169e17969923208411991e77533d5cf0a0d6f3df66f17d750f6b91;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6169e17969923208411991e77533d5cf0a0d6f3df66f17d750f6b91;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Fri, 11 Dec 2026 12:32:01 GMT
+etag: "DE1FF9BC955F34B6EDE5CBA5F2E7392B"
+last-modified: Fri, 11 Dec 2026 12:32:01 GMT
+set-cookie: acw_tc=2ff6169e17969923208411991e77533d5cf0a0d6f3df66f17d750f6b91;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6169e17969923208411991e77533d5cf0a0d6f3df66f17d750f6b91;path=/;HttpOnly;Max-Age=3600
+vary: Origin
+via: ens-cache8.mo10[14,0,DP], ens-cache8.mo10[19,18,200-0,M], ens-cache8.mo10[21,0], ens-cache1.us27[893,0,DP], ens-cache1.us27[894,894,200-0,M], ens-cache10.us27[895,0]
+x-site-cache-status: MISS
+strict-transport-security: max-age=15552000
+x-oss-request-id: 6B1BED41D5B2A238371A557B
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 4693114500365814186
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545796
+x-oss-meta-ctime: 1796992321
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1796992321
+x-oss-meta-uid: 10001
+x-oss-version-id: CAEQ_gUYgYDAt8atlJMaIiA1YWI1MzNjYjIyODM0MGU3YmMxNGY3NzQzMTg2ZTEwNw--
+content-md5: 3h/5vJVfNLbt5cul8uc5Kw==
+x-oss-server-time: 9
+timing-allow-origin: *
+eagleid: 2ff6169e17969923208411991e, 2ff6169e17969923208411991e, 2ff6169e17969923208411991e
+req-cost-time: 23
+req-arrive-time: 1796992321569
+resp-start-time: 1796992321593
+x-envoy-upstream-service-time: 23
+ali-swift-global-savetime: 1796992321
+x-swift-savetime: Fri, 11 Dec 2026 12:32:01 GMT
+x-swift-cachetime: 60
+cache-control: max-age=60
+
+<?xml version="1.0" encoding="utf-8"?>
+<SpecialInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" SpecType="4">
+  <System>
+    <SysAuthor>SMG-CPT</SysAuthor>
+    <SysPubdate>2024-04-30 22:19 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <SpecialInfoReport>
+      <Inforce>0</Inforce>
+      <ValidFor>2024-04-30 22:19 GMT+8</ValidFor>
+      <ExpireIn Unit="Hour"/>
+      <Title>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+      </Title>
+      <Description>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+        <Chinese_feed></Chinese_feed>
+        <Portuguese_feed></Portuguese_feed>
+        <English_feed></English_feed>
+      </Description>
+      <TTS>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+      </TTS>
+    </SpecialInfoReport>
+  </Custom>
+</SpecialInfo>
