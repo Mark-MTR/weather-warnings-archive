@@ -1,0 +1,15 @@
+HTTP/2 200 
+date: Fri, 11 Dec 2026 00:11:36 GMT
+content-type: application/json; charset=utf-8
+vary: Accept-Encoding
+access-control-allow-origin: *
+server: HKO
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: no-referrer-when-downgrade
+content-security-policy: default-src 'self'; frame-ancestors 'self';
+referrer-policy: no-referrer-when-downgrade
+content-encoding: gzip
+
+{"swt":[{"desc":"与高空扰动相关的骤雨正在珠江口一带发展。预料本港今日间中有骤雨，初时雨势有时较大，局部地区有雷暴。早上天气清凉，新界气温比市区再低两三度。市民特别是进行户外活动的人士请留意天气变化，注意保暖，并关顾长者及慢性病患者。","updateTime":"2026-12-11T06:45:00+08:00"}]}
