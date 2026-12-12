@@ -1,0 +1,99 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+set-cookie: acw_tc=9b6682a017970919192077825ef6596125645b98c8b9866b3a0ae02a41;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b6682a017970919192077825ef6596125645b98c8b9866b3a0ae02a41;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Sat, 12 Dec 2026 16:12:00 GMT
+last-modified: Sat, 12 Dec 2026 16:11:04 GMT
+set-cookie: acw_tc=9b6682a017970919192077825ef6596125645b98c8b9866b3a0ae02a41;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b6682a017970919192077825ef6596125645b98c8b9866b3a0ae02a41;path=/;HttpOnly;Max-Age=3600
+vary: Accept-Encoding,Origin
+via: ens-cache8.mo10[12,0,DP], ens-cache8.mo10[12,12,200-0,M], ens-cache4.mo10[14,0], ens-cache22.us37[910,0,DP], ens-cache22.us37[911,911,200-0,M], ens-cache12.us37[912,0]
+x-site-cache-status: MISS
+strict-transport-security: max-age=15552000
+x-oss-request-id: 6B1D725068A37436300090D4
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 2568267650669468499
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1793069138
+x-oss-meta-ctime: 1797091864
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1797091864
+x-oss-meta-uid: 10001
+x-oss-version-id: CAEQ_gUYgYCAwa.LrJMaIiAxYmNhOWNmZWZlZWI0NjNjOWFkZTM4ZTNmNDFlN2FiZA--
+content-md5: fCPF+HImfQKwpu2Yth9lcQ==
+x-oss-server-time: 6
+timing-allow-origin: *
+eagleid: 9b6682a017970919192077825e, 9b6682a017970919192077825e, 9b6682a017970919192077825e
+req-cost-time: 18
+req-arrive-time: 1797091919986
+resp-start-time: 1797091920005
+x-envoy-upstream-service-time: 18
+ali-swift-global-savetime: 1797091919
+x-swift-savetime: Sat, 12 Dec 2026 16:12:00 GMT
+x-swift-cachetime: 59
+cache-control: max-age=60
+
+<?xml version="1.0" encoding="UTF-8"?>
+<FireRiskAlert xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <System>
+    <SysAuthor>SMG-DDI</SysAuthor>
+    <SysPubdate>2026-11-29 17:13:00 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <FireRiskAlertReport>
+      <Status>0</Status>
+      <Inforce>0</Inforce>
+      <Telegram>0</Telegram>
+      <ValidFor/>
+      <Title>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Title>
+      <Description>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+        <redirectURL>
+          <Chinese/>
+          <English/>
+          <Portuguese/>
+        </redirectURL>
+      </Description>
+      <ShortDescription>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </ShortDescription>
+      <TTS>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </TTS>
+      <Icon>
+        <IconURL/>
+      </Icon>
+    </FireRiskAlertReport>
+    <Complementary>
+      <Tips>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Tips>
+      <Other>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Other>
+    </Complementary>
+  </Custom>
+</FireRiskAlert>
