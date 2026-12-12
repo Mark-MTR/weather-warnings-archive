@@ -1,0 +1,83 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+content-length: 989
+set-cookie: acw_tc=0819529517971111154405079e565d4663c1de666cd25253ef6c5237d7;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=0819529517971111154405079e565d4663c1de666cd25253ef6c5237d7;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Sat, 12 Dec 2026 21:31:56 GMT
+last-modified: Sat, 12 Dec 2026 21:30:59 GMT
+set-cookie: acw_tc=0819529517971111154405079e565d4663c1de666cd25253ef6c5237d7;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=0819529517971111154405079e565d4663c1de666cd25253ef6c5237d7;path=/;HttpOnly;Max-Age=3600
+vary: Accept-Encoding,Origin
+via: ens-cache4.mo10[11,0,DP], ens-cache4.mo10[12,11,200-0,M], ens-cache5.mo10[13,0], ens-cache6.us26[849,0,DP], ens-cache6.us26[888,888,200-0,M], ens-cache1.us26[889,0]
+x-site-cache-status: MISS
+strict-transport-security: max-age=15552000
+x-oss-request-id: 6B1DBD4C533755383772D295
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 8066228493318588786
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545795
+x-oss-meta-ctime: 1797111059
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1797111059
+x-oss-meta-uid: 10001
+x-oss-version-id: CAEQ_gUYgYCAnZXVsJMaIiAwYTllZDQ1MzRjNzM0NTQ3YjVlYmFhMDUwYTQ2OTRmOA--
+content-md5: gELc5Sli+xzelPKgYE6SwA==
+x-oss-server-time: 7
+timing-allow-origin: *
+eagleid: 0819529517971111154405079e, 0819529517971111154405079e, 0819529517971111154405079e
+req-cost-time: 16
+req-arrive-time: 1797111116184
+resp-start-time: 1797111116200
+x-envoy-upstream-service-time: 16
+ali-swift-global-savetime: 1797111116
+x-swift-savetime: Sat, 12 Dec 2026 21:31:56 GMT
+x-swift-cachetime: 60
+cache-control: max-age=60
+
+<?xml version="1.0" encoding="utf-8"?>
+<SpecialInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" SpecType="1">
+  <System>
+    <SysAuthor>SMG-CPT</SysAuthor>
+    <SysPubdate>2026-12-13 05:26 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <SpecialInfoReport>
+      <Inforce>1</Inforce>
+      <wx_group_push>default</wx_group_push>
+      <ValidFor>2026-12-13 05:25</ValidFor>
+      <ExpireIn Unit="Hour"/>
+      <Title>
+        <Chinese>特別天氣信息</Chinese>
+        <Portuguese>Informação meteorológica especial</Portuguese>
+        <English>Special Weather Information</English>
+      </Title>
+      <Event>
+        <Chinese>臨近降雨提示</Chinese>
+        <Portuguese>Aviso de chuva iminente</Portuguese>
+        <English>Nearby rainfall advisory.</English>
+        <Code>1-3</Code>
+        <SigUpdate>0</SigUpdate>
+        <Icon></Icon>
+      </Event>
+      <Description>
+        <Chinese>預料雨區將於短時間內移近本澳。本澳部份地區將可能出現大雨。請市民留意。(於 2026年12月13日05時25分 更新)</Chinese>
+        <Portuguese>Prevê-se que num curto período de tempo, uma área de chuvas se aproxime de Macau. Há probalidade de chuvas fortes, em algumas zonas de Macau. Recomenda-se à população que preste atenção às condições meteorológicas. ( Data de actualização: 2026-12-13 05H25 )</Portuguese>
+        <English>Rain area is going to move towards Macau within a short period of time. Heavy rain may occur in some areas of Macau. Public should stay alert. ( Update Time: 2026-12-13 05H25 )</English>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+      </Description>
+      <TTS>
+        <Chinese>預料雨區將於短時間內移近本澳。本澳部份地區將可能出現大雨。請市民留意。(於 2026年12月13日05時25分 更新)</Chinese>
+        <Portuguese>Prevê-se que num curto período de tempo, uma área de chuvas se aproxime de Macau. Há probalidade de chuvas fortes, em algumas zonas de Macau. Recomenda-se à população que preste atenção às condições meteorológicas. ( Data de actualização: 2026-12-13 05H25 )</Portuguese>
+        <English>Rain area is going to move towards Macau within a short period of time. Heavy rain may occur in some areas of Macau. Public should stay alert. ( Update Time: 2026-12-13 05H25 )</English>
+      </TTS>
+    </SpecialInfoReport>
+  </Custom>
+</SpecialInfo>
