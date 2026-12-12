@@ -1,0 +1,82 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+set-cookie: acw_tc=2ff6179a17970871015634625ee28aa1f286cadc00951e9f78c0295b60;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6179a17970871015634625ee28aa1f286cadc00951e9f78c0295b60;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Sat, 12 Dec 2026 14:51:42 GMT
+last-modified: Sat, 12 Dec 2026 14:50:42 GMT
+set-cookie: acw_tc=2ff6179a17970871015634625ee28aa1f286cadc00951e9f78c0295b60;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6179a17970871015634625ee28aa1f286cadc00951e9f78c0295b60;path=/;HttpOnly;Max-Age=3600
+vary: Accept-Encoding,Origin
+via: ens-cache5.mo10[13,0,DP], ens-cache5.mo10[13,13,200-0,M], ens-cache9.mo10[14,0], ens-cache3.us22[615,0,DP], ens-cache3.us22[616,616,200-0,M], ens-cache6.us22[618,0]
+x-site-cache-status: MISS
+strict-transport-security: max-age=15552000
+x-oss-request-id: 6B1D5F7EEB11EE3833EFEFCE
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 5998971477338395132
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545795
+x-oss-meta-ctime: 1797087042
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1797087042
+x-oss-meta-uid: 10001
+x-oss-version-id: CAEQ_gUYgYDA2Jr4qpMaIiA0YjdlNDc0MWEyYTU0ZWNkOGNkMzJiNjM3NTNjNzc2MA--
+content-md5: Nx9iqch8oGr4rVPVktlbig==
+x-oss-server-time: 7
+timing-allow-origin: *
+eagleid: 2ff6179a17970871015634625e, 2ff6179a17970871015634625e, 2ff6179a17970871015634625e
+req-cost-time: 18
+req-arrive-time: 1797087102082
+resp-start-time: 1797087102100
+x-envoy-upstream-service-time: 17
+ali-swift-global-savetime: 1797087102
+x-swift-savetime: Sat, 12 Dec 2026 14:51:42 GMT
+x-swift-cachetime: 60
+cache-control: max-age=60
+
+<?xml version="1.0" encoding="utf-8"?>
+<SpecialInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" SpecType="1">
+  <System>
+    <SysAuthor>SMG-CPT</SysAuthor>
+    <SysPubdate>2026-12-12 16:44 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <SpecialInfoReport>
+      <Inforce>1</Inforce>
+      <wx_group_push>default</wx_group_push>
+      <ValidFor>2026-12-12 16:45</ValidFor>
+      <ExpireIn Unit="Hour"/>
+      <Title>
+        <Chinese>特別天氣信息</Chinese>
+        <Portuguese>Informação meteorológica especial</Portuguese>
+        <English>Special Weather Information</English>
+      </Title>
+      <Event>
+        <Chinese>橋上大風提示</Chinese>
+        <Portuguese>Informação de aviso de ventos fortes em pontes</Portuguese>
+        <English>Bridge high wind advisory information</English>
+        <Code>1-4</Code>
+        <SigUpdate>0</SigUpdate>
+        <Icon></Icon>
+      </Event>
+      <Description>
+        <Chinese>現時跨海大橋風力間中達到強風程度及有陣風，呼籲大橋使用者注意安全，電單車駕駛者請使用西灣大橋或澳門大橋電單車專道進行往返。(於 2026年12月12日16時45分 更新)</Chinese>
+        <Portuguese>O vento nas pontes pode atingir, ocasionalmente, o nível forte com rajadas. Recomenda-se a todos os condutores prestarem atenção à segurança rodoviária, e sugere-se que os condutores de motociclos e ciclomotores utilizem o corredor exclusivo na Ponte Sai Van ou Ponte Macau. ( Data de actualização: 2026-12-12 16H45 )</Portuguese>
+        <English>Strong-level winds with gusts are affecting the sea bridges. Road users are advised to pay attention to traffic safety. Motorcyclists should travel between Macao Peninsula and Taipa Island through motorcycle lanes on Sai Van Bridge or Macau Bridge. ( Update Time: 2026-12-12 16H45 )</English>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+      </Description>
+      <TTS>
+        <Chinese>現時跨海大橋風力間中達到強風程度及有陣風，呼籲大橋使用者注意安全，電單車駕駛者請使用西灣大橋或澳門大橋電單車專道進行往返。(於 2026年12月12日16時45分 更新)</Chinese>
+        <Portuguese>O vento nas pontes pode atingir, ocasionalmente, o nível forte com rajadas. Recomenda-se a todos os condutores prestarem atenção à segurança rodoviária, e sugere-se que os condutores de motociclos e ciclomotores utilizem o corredor exclusivo na Ponte Sai Van ou Ponte Macau. ( Data de actualização: 2026-12-12 16H45 )</Portuguese>
+        <English>Strong-level winds with gusts are affecting the sea bridges. Road users are advised to pay attention to traffic safety. Motorcyclists should travel between Macao Peninsula and Taipa Island through motorcycle lanes on Sai Van Bridge or Macau Bridge. ( Update Time: 2026-12-12 16H45 )</English>
+      </TTS>
+    </SpecialInfoReport>
+  </Custom>
+</SpecialInfo>
