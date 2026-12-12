@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+content-length: 513
+set-cookie: acw_tc=9b6682a117971123229912047eb5d8f05474c3132795846db43cd60baf;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b6682a117971123229912047eb5d8f05474c3132795846db43cd60baf;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Sat, 12 Dec 2026 21:52:03 GMT
+etag: "50F5E5FA511C71060AF586810D37A1F1"
+last-modified: Sat, 12 Dec 2026 21:51:53 GMT
+vary: Origin
+via: ens-cache10.us37[846,0,DP], ens-cache10.us37[850,850,200-0,M], ens-cache13.us37[851,0]
+x-oss-request-id: 6B1DC203056937393045B3FF
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 5066258621263330209
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgYDAorf7sJMaIiA3NjM0OGIzZmZlMTY0MDRhODljMGNiZGNlNjZkNjRkMQ--
+content-md5: UPXl+lEccQYK9YaBDTeh8Q==
+x-oss-server-time: 6
+ali-swift-global-savetime: 1797112323
+x-site-cache-status: MISS
+x-swift-savetime: Sat, 12 Dec 2026 21:52:03 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 9b6682a117971123229912047e
+
+{"updateTime":"2026-12-13 05:51:53","specialAlert":[{"slug":"specialInfo","updatedAt":"2026-12-13 05:50","validFor":"2026-12-13 05:50:00","signalChangeAt":null,"inforce":"","title":"特别天气信息","eventTitle":"临近降雨提示","event":"临近降雨提示","eventCode":"1-3","description":"现时路环正受大雨影响，短时间内雨势将会维持，请市民注意出行安全。","shortDescription":"","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/all_alert.png","tips":"","other":""}]}
