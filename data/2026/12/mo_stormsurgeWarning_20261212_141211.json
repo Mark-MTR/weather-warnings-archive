@@ -1,0 +1,35 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json
+content-length: 587
+set-cookie: acw_tc=2ff6169917970559306873186ec68b095012e7b36a8d66da75ff8aceff;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6169917970559306873186ec68b095012e7b36a8d66da75ff8aceff;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Sat, 12 Dec 2026 06:12:11 GMT
+etag: "39A90CFCAE6656D6ED701FDB861DED96"
+last-modified: Tue, 01 Sep 2026 03:04:20 GMT
+vary: Origin
+via: ens-cache3.us27[870,0,DP], ens-cache3.us27[871,871,200-0,M], ens-cache5.us27[872,0]
+x-oss-request-id: 6B1CE5BBFC4F3F323223669A
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 5778180013978790231
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1788231860
+x-oss-meta-ctime: 1788231860
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1788231860
+x-oss-meta-uid: 10001
+x-oss-version-id: CAEQ9gUYgYDA98HZ64IaIiA3N2FkYjFlYWU0Y2I0NWMxYmZkYTVkODQ0YmU3NWE5ZQ--
+content-md5: OakM/K5mVtbtcB/bhh3tlg==
+x-oss-server-time: 18
+ali-swift-global-savetime: 1797055931
+x-site-cache-status: MISS
+x-swift-savetime: Sat, 12 Dec 2026 06:12:11 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 2ff6169917970559306873186e
+
+{"updateTime":"2026-09-01 11:04:20","stormsurgeWarning":{"status":0,"action":"NIL","affectedMacao":"","affectedTaipa":"","affectedColoane":"","misc":"","precautions":"","ssProb":null,"slug":"stormsurge","tcId":null,"smgId":null,"updatedAt":"2025-10-05 13:00","issuedAt":"2025-10-05 13:00","showDateTime":null,"signalChangeAt":null,"validFor":null,"inforce":"0","headmsg":null,"warncode":"NIL","title":"现时没有风暴潮警告","description":"现时没有风暴潮警告。","iconUrl":"","tips":"","other":"","affectedAreasMacao":"","affectedAreasTaipa":"","affectedAreasColoane":""}}
