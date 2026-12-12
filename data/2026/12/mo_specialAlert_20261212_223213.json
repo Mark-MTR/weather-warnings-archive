@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+content-length: 600
+set-cookie: acw_tc=2ff6179817970859333644724ebd856344ccb046f2c11eabd9db5530af;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6179817970859333644724ebd856344ccb046f2c11eabd9db5530af;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Sat, 12 Dec 2026 14:32:13 GMT
+etag: "F0F8F7AFE9E44A69D8BC32B0159F6F85"
+last-modified: Sat, 12 Dec 2026 08:44:15 GMT
+vary: Origin
+via: ens-cache3.us22[197,0,DP], ens-cache3.us22[197,196,200-0,M], ens-cache4.us22[197,0]
+x-oss-request-id: 6B1D5AED1C0FF73231863577
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 3046233596109027806
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgoCAoJ7ZpZMaIiBjMjA0ODRmODA3NzQ0MmUyODBlYzE3NTJlZmNjZDg0YQ--
+content-md5: 8Pj3r+nkSmnYvDKwFZ9vhQ==
+x-oss-server-time: 6
+ali-swift-global-savetime: 1797085933
+x-site-cache-status: MISS
+x-swift-savetime: Sat, 12 Dec 2026 14:32:13 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 2ff6179817970859333644724e
+
+{"updateTime":"2026-12-12 16:44:15","specialAlert":[{"slug":"specialInfo","updatedAt":"2026-12-12 16:45","validFor":"2026-12-12 16:45:00","signalChangeAt":null,"inforce":"","title":"特别天气信息","eventTitle":"桥上大风提示","event":"桥上大风提示","eventCode":"1-4","description":"现时跨海大桥风力间中达到强风程度及有阵风，呼吁大桥使用者注意安全，电单车驾驶者请使用西湾大桥或澳门大桥电单车专道进行往返。","shortDescription":"","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/all_alert.png","tips":"","other":""}]}
