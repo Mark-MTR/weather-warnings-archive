@@ -1,0 +1,98 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+content-length: 448
+set-cookie: acw_tc=2ff6179517971627030595586e8e35a9b13cff0bc0b59edb34cfcdecb5;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6179517971627030595586e8e35a9b13cff0bc0b59edb34cfcdecb5;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Sun, 13 Dec 2026 11:51:43 GMT
+last-modified: Sun, 13 Dec 2026 11:51:26 GMT
+set-cookie: acw_tc=2ff6179517971627030595586e8e35a9b13cff0bc0b59edb34cfcdecb5;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6179517971627030595586e8e35a9b13cff0bc0b59edb34cfcdecb5;path=/;HttpOnly;Max-Age=3600
+vary: Accept-Encoding,Origin
+via: ens-cache3.mo10[12,0,DP], ens-cache3.mo10[12,12,200-0,M], ens-cache9.mo10[22,0], ens-cache10.us22[625,0,DP], ens-cache10.us22[630,629,200-0,M], ens-cache1.us22[634,0]
+x-site-cache-status: MISS
+strict-transport-security: max-age=15552000
+x-oss-request-id: 6B1E86CF337D793630E0EC1B
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 13978174472833376781
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545794
+x-oss-meta-ctime: 1797162686
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1797162686
+x-oss-meta-uid: 10001
+x-oss-version-id: CAEQ_gUYgYDAkNf8vJMaIiA4MzFkNjgzZmI0N2E0NWI3YWY3NDA2Y2Y1NzliMGEwMg--
+content-md5: WSZ3joCxl1oUhD67ckJs+w==
+x-oss-server-time: 8
+timing-allow-origin: *
+eagleid: 2ff6179517971627030595586e, 2ff6179517971627030595586e, 2ff6179517971627030595586e
+req-cost-time: 26
+req-arrive-time: 1797162703567
+resp-start-time: 1797162703593
+x-envoy-upstream-service-time: 25
+ali-swift-global-savetime: 1797162703
+x-swift-savetime: Sun, 13 Dec 2026 11:51:43 GMT
+x-swift-cachetime: 60
+cache-control: max-age=60
+
+<?xml version="1.0" encoding="utf-8"?>
+<InfoAlert xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="InfoAlert.xsd">
+  <System>
+    <SysAuthor>SMG-CPT</SysAuthor>
+    <SysPubdate>2026-12-04 00:00 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <InfoAlertReport>
+      <Inforce>0</Inforce>
+      <grade>0</grade>
+      <ValidFor>2026-12-04 00:00</ValidFor>
+      <Title>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+      </Title>
+      <Description>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+        <Chinese_feed>0</Chinese_feed>
+        <Portuguese_feed>0</Portuguese_feed>
+        <English_feed>0</English_feed>
+        <redirectURL>
+          <Chinese></Chinese>
+          <English></English>
+          <Portuguese></Portuguese>
+        </redirectURL>
+      </Description>
+      <TTS>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+      </TTS>
+      <Icon>
+        <IconURL>
+          <Chinese></Chinese>
+          <English></English>
+          <Portuguese></Portuguese>
+        </IconURL>
+      </Icon>
+    </InfoAlertReport>
+    <Complementary>
+      <Tips>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+      </Tips>
+      <Other>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Other>
+    </Complementary>
+  </Custom>
+</InfoAlert>
