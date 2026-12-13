@@ -1,0 +1,99 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+set-cookie: acw_tc=0830559a17972047199466091e84d810b5d3164a65c0cf8c0f5264d410;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=0830559a17972047199466091e84d810b5d3164a65c0cf8c0f5264d410;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Sun, 13 Dec 2026 23:32:00 GMT
+last-modified: Sun, 13 Dec 2026 23:31:21 GMT
+set-cookie: acw_tc=0830559a17972047199466091e84d810b5d3164a65c0cf8c0f5264d410;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=0830559a17972047199466091e84d810b5d3164a65c0cf8c0f5264d410;path=/;HttpOnly;Max-Age=3600
+vary: Accept-Encoding,Origin
+via: ens-cache22.hk24[11,0,DP], ens-cache22.hk24[12,12,200-0,M], ens-cache9.hk24[15,0], ens-cache6.us24[780,0,DP], ens-cache6.us24[781,780,200-0,M], ens-cache6.us24[781,0]
+x-site-cache-status: MISS
+strict-transport-security: max-age=15552000
+x-oss-request-id: 6B1F2AF02E39073831E6F747
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 1938825063535431236
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545797
+x-oss-meta-ctime: 1797204681
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1797204681
+x-oss-meta-uid: 10001
+x-oss-version-id: CAEQ_gUYgYCAmqT.xpMaIiBhM2I4Mjk1ZWMzZDA0NTJiOWVhMDYwOTdkNDhmYTJjMA--
+content-md5: de9N/rBgLTk7l66Ip89V6w==
+x-oss-server-time: 9
+timing-allow-origin: *
+eagleid: 0830559a17972047199466091e, 0830559a17972047199466091e, 0830559a17972047199466091e
+req-cost-time: 24
+req-arrive-time: 1797204720593
+resp-start-time: 1797204720617
+x-envoy-upstream-service-time: 23
+ali-swift-global-savetime: 1797204720
+x-swift-savetime: Sun, 13 Dec 2026 23:32:00 GMT
+x-swift-cachetime: 60
+cache-control: max-age=60
+
+<?xml version="1.0" encoding="UTF-8"?>
+<TempDropAlert xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <System>
+    <SysAuthor>SMG-DDI</SysAuthor>
+    <SysPubdate>2026-12-10 08:07:00 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <TempDropAlertReport>
+      <Status>0</Status>
+      <Inforce>0</Inforce>
+      <Telegram>0</Telegram>
+      <ValidFor/>
+      <Title>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Title>
+      <Description>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+        <redirectURL>
+          <Chinese/>
+          <English/>
+          <Portuguese/>
+        </redirectURL>
+      </Description>
+      <ShortDescription>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </ShortDescription>
+      <TTS>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </TTS>
+      <Icon>
+        <IconURL/>
+      </Icon>
+    </TempDropAlertReport>
+    <Complementary>
+      <Tips>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Tips>
+      <Other>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Other>
+    </Complementary>
+  </Custom>
+</TempDropAlert>
