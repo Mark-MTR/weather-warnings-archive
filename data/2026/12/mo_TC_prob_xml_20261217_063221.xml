@@ -1,0 +1,75 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+content-length: 809
+set-cookie: acw_tc=9b6682a217974603406394420ec54d9ebf7ef2ed8adbd8be5164f5cd65;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b6682a217974603406394420ec54d9ebf7ef2ed8adbd8be5164f5cd65;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Wed, 16 Dec 2026 22:32:21 GMT
+etag: "B5B6930265E1295E75A52640FDFFA9C5"
+last-modified: Wed, 16 Dec 2026 22:31:36 GMT
+via: ens-cache2.us37[871,0,DP], ens-cache2.us37[873,872,200-0,M], ens-cache14.us37[878,0]
+x-oss-request-id: 6B2311756AC5903931B45483
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 6225740742297175354
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545794
+x-oss-meta-ctime: 1797460296
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1797460296
+x-oss-meta-uid: 10001
+content-md5: tbaTAmXhKV51pSZA/f+pxQ==
+x-oss-server-time: 4
+ali-swift-global-savetime: 1797460341
+x-site-cache-status: MISS
+x-swift-savetime: Wed, 16 Dec 2026 22:32:21 GMT
+x-swift-cachetime: 60
+cache-control: max-age=60
+timing-allow-origin: *
+eagleid: 9b6682a217974603406394420e
+
+<?xml version="1.0" encoding="UTF-8"?>
+<tcprob>
+  <System>
+    <SysAuthor>SMG</SysAuthor>
+    <SysPubdate>2026-09-03 20:57 GMT+8</SysPubdate>
+    <SysSubmitdate/>
+    <SysInfo>
+      <version/>
+    </SysInfo>
+  </System>
+  <ReportInfo>
+    <ReportTitle/>
+    <ReportType>tc_prob_table</ReportType>
+    <ReportNo>TP-2026-003-016</ReportNo>
+    <ReportAmend/>
+    <RecordId>472</RecordId>
+  </ReportInfo>
+  <updatetime>2026-09-03 21:00</updatetime>
+  <Status>0</Status>
+  <Description>
+    <chinese/>
+    <english/>
+    <portuguese/>
+  </Description>
+  <SigUpdate/>
+  <info>
+    <table_title>
+      <chinese/>
+      <portuguese/>
+      <english/>
+    </table_title>
+    <name>
+      <chinese/>
+      <portuguese/>
+      <english/>
+    </name>
+    <grade/>
+    <smgid/>
+    <id/>
+  </info>
+  <tcwarn/>
+</tcprob>
