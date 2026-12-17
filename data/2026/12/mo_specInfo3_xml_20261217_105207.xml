@@ -1,0 +1,73 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+set-cookie: acw_tc=9b6682a017974759270141659e5d482e5789984b28c4dde0e842bf1e74;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b6682a017974759270141659e5d482e5789984b28c4dde0e842bf1e74;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Thu, 17 Dec 2026 02:52:07 GMT
+last-modified: Thu, 17 Dec 2026 02:51:32 GMT
+vary: Accept-Encoding
+via: ens-cache1.us37[851,0,DP], ens-cache1.us37[853,854,200-0,M], ens-cache12.us37[856,0]
+x-oss-request-id: 6B234E573F9B873931B4E96D
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 2434769488179645241
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545796
+x-oss-meta-ctime: 1797475892
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1797475892
+x-oss-meta-uid: 10001
+content-md5: RWAyrvBsqe/dIoBJwn1EYg==
+x-oss-server-time: 7
+ali-swift-global-savetime: 1797475927
+x-site-cache-status: MISS
+x-swift-savetime: Thu, 17 Dec 2026 02:52:07 GMT
+x-swift-cachetime: 60
+cache-control: max-age=60
+timing-allow-origin: *
+eagleid: 9b6682a017974759270141659e
+
+<?xml version="1.0" encoding="utf-8"?>
+<SpecialInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" SpecType="3">
+  <System>
+    <SysAuthor>SMG-CPT</SysAuthor>
+    <SysPubdate>2026-07-25 18:40 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <SpecialInfoReport>
+      <Inforce>0</Inforce>
+      <wx_group_push></wx_group_push>
+      <ValidFor>2026-07-25 18:40</ValidFor>
+      <ExpireIn Unit="Hour"/>
+      <Title>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+      </Title>
+      <Event>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+        <SigUpdate>0</SigUpdate>
+        <Icon></Icon>
+      </Event>
+      <Description>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+        <Chinese_feed></Chinese_feed>
+        <Portuguese_feed></Portuguese_feed>
+        <English_feed></English_feed>
+      </Description>
+      <TTS>
+        <Chinese></Chinese>
+        <Portuguese></Portuguese>
+        <English></English>
+      </TTS>
+    </SpecialInfoReport>
+  </Custom>
+</SpecialInfo>
