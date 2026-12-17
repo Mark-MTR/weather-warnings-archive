@@ -1,0 +1,92 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+content-length: 430
+set-cookie: acw_tc=9b6682a417974927311766708ea821f7f7d0a7e48055205f39fcada629;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b6682a417974927311766708ea821f7f7d0a7e48055205f39fcada629;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Thu, 17 Dec 2026 07:32:11 GMT
+last-modified: Thu, 17 Dec 2026 07:31:56 GMT
+vary: Accept-Encoding
+via: ens-cache14.us37[830,0,DP], ens-cache14.us37[833,832,200-0,M], ens-cache16.us37[834,0]
+x-oss-request-id: 6B238FFB30856F3430F8C717
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 1938825063535431236
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545797
+x-oss-meta-ctime: 1797492716
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1797492716
+x-oss-meta-uid: 10001
+content-md5: de9N/rBgLTk7l66Ip89V6w==
+x-oss-server-time: 6
+ali-swift-global-savetime: 1797492732
+x-site-cache-status: MISS
+x-swift-savetime: Thu, 17 Dec 2026 07:32:12 GMT
+x-swift-cachetime: 60
+cache-control: max-age=60
+timing-allow-origin: *
+eagleid: 9b6682a417974927311766708e
+
+<?xml version="1.0" encoding="UTF-8"?>
+<TempDropAlert xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <System>
+    <SysAuthor>SMG-DDI</SysAuthor>
+    <SysPubdate>2026-12-10 08:07:00 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <TempDropAlertReport>
+      <Status>0</Status>
+      <Inforce>0</Inforce>
+      <Telegram>0</Telegram>
+      <ValidFor/>
+      <Title>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Title>
+      <Description>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+        <redirectURL>
+          <Chinese/>
+          <English/>
+          <Portuguese/>
+        </redirectURL>
+      </Description>
+      <ShortDescription>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </ShortDescription>
+      <TTS>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </TTS>
+      <Icon>
+        <IconURL/>
+      </Icon>
+    </TempDropAlertReport>
+    <Complementary>
+      <Tips>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Tips>
+      <Other>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Other>
+    </Complementary>
+  </Custom>
+</TempDropAlert>
