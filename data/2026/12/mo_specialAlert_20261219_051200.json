@@ -1,0 +1,28 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+set-cookie: acw_tc=2ff6179c17976283202564088e9f4c840af9b5005920e1067cf6be7558;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6179c17976283202564088e9f4c840af9b5005920e1067cf6be7558;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Fri, 18 Dec 2026 21:12:00 GMT
+last-modified: Fri, 18 Dec 2026 16:07:47 GMT
+vary: Accept-Encoding
+vary: Origin
+via: ens-cache6.us22[637,0,DP], ens-cache6.us22[638,639,200-0,M], ens-cache8.us22[640,0]
+x-oss-request-id: 6B25A1A04F0FE4373557C872
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 13448349131664479874
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgYDA89bRp5QaIiBlZTRjMjU2NDcxZGE0ZGZmODQ3NDNmZWQwYWQwOTQ4YQ--
+content-md5: K7ae4W6FzsdohmwvJZuUDA==
+x-oss-server-time: 6
+ali-swift-global-savetime: 1797628320
+x-site-cache-status: MISS
+x-swift-savetime: Fri, 18 Dec 2026 21:12:00 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 2ff6179c17976283202564088e
+
+{"updateTime":"2026-12-19 00:07:47","specialAlert":[{"slug":"specialInfo2","updatedAt":"2026-12-19 00:06","validFor":"2026-12-19 00:06:00","signalChangeAt":null,"inforce":"","title":"特别天气信息","eventTitle":"特别天气信息","event":"气象局已发出特别天气信息","eventCode":"1-1","description":"预料一股冬季季风将于今日(12月19日)日间抵达广东沿岸，届时本澳雨势渐转频密，随后北风将会增强，风力达6级及有阵风，晚间气温显著下降；预料回归纪念日(20日)及下周一(21日)天气寒冷，最低气温约为摄氏8度或以下，温度体感会较实际温度更低。请市民留意天气变化，注意保暖。","shortDescription":"","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/all_alert.png","tips":"","other":""},{"slug":"tempDropAlert","updatedAt":"2026-12-18 17:15","validFor":"2026-12-18 17:15:00","signalChangeAt":null,"inforce":"3","title":"降温提示","eventTitle":"","event":"","eventCode":"","description":"预料本澳48小时内气温将大幅显著下降，请市民留意气温的急剧变化，及时添衣注意保暖。","shortDescription":"","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/tempdrop.png","tips":"","other":""}]}
