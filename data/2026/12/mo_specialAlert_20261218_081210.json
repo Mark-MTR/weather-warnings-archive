@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+content-length: 54
+set-cookie: acw_tc=a3b53caf17975527304393855d773260b8b9b58c940425204de069ffb4;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=a3b53caf17975527304393855d773260b8b9b58c940425204de069ffb4;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Fri, 18 Dec 2026 00:12:10 GMT
+etag: "63B8A177A8D6E7B491029907FD8746ED"
+last-modified: Mon, 14 Dec 2026 21:35:15 GMT
+vary: Origin
+via: ens-cache31.us34[211,0,DP], ens-cache31.us34[211,211,200-0,M], ens-cache27.us34[215,0]
+x-oss-request-id: 6B247A5A01B8FA3136738013
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 14714094576135274514
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgYCAo7L22ZMaIiAwZTMwNWY5NWM1ZTI0MmEzYWJkNTI4ODEyYWZiYTRiOA--
+content-md5: Y7ihd6jW57SRApkH/YdG7Q==
+x-oss-server-time: 4
+ali-swift-global-savetime: 1797552730
+x-site-cache-status: MISS
+x-swift-savetime: Fri, 18 Dec 2026 00:12:10 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: a3b53caf17975527304393855d
+
+{"updateTime":"2026-12-15 05:35:14","specialAlert":[]}
