@@ -1,0 +1,15 @@
+HTTP/2 200 
+date: Fri, 18 Dec 2026 12:31:58 GMT
+content-type: application/json; charset=utf-8
+vary: Accept-Encoding
+access-control-allow-origin: *
+server: HKO
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: no-referrer-when-downgrade
+content-security-policy: default-src 'self'; frame-ancestors 'self';
+referrer-policy: no-referrer-when-downgrade
+content-encoding: gzip
+
+{"swt":[{"desc":"预料一道冷锋会在明日（12月19日）横过华南沿岸地区，届时本港北风增强及有雨，日间气温将显著下降，明晚市区最低约13度，多处地区寒冷，气温再低两三度。受随后的强烈冬季季候风影响，星期日（12月20日）及星期一（12月21日）早晚寒冷，市区最低气温在10、 11度左右，新界部分地区严寒，高地气温更有机会接近冰点，市民请注意保暖，并关顾长者及慢性病患者。由于风势颇大，风寒效应明显，市民特别是进行户外活动的人士请留意天气变化及天文台发出的天气警告，注意安全。","updateTime":"2026-12-18T16:30:00+08:00"}]}
