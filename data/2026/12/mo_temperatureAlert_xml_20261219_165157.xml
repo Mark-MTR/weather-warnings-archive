@@ -1,0 +1,107 @@
+HTTP/2 200 
+server: ESA
+content-type: text/xml
+content-length: 2006
+set-cookie: acw_tc=9b66829717976703166444114e91d572e4e666bf612d83bc7007636864;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=9b66829717976703166444114e91d572e4e666bf612d83bc7007636864;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Sat, 19 Dec 2026 08:51:57 GMT
+last-modified: Sat, 19 Dec 2026 08:51:28 GMT
+vary: Accept-Encoding
+via: ens-cache11.us37[845,0,DP], ens-cache11.us37[847,847,200-0,M], ens-cache3.us37[848,0]
+x-oss-request-id: 6B2645AD68A3743732D461AF
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 15908491745769518314
+x-oss-storage-class: Standard
+x-oss-meta-atime: 1789545795
+x-oss-meta-ctime: 1797670288
+x-oss-meta-gid: 10001
+x-oss-meta-mode: 33188
+x-oss-meta-mtime: 1797670288
+x-oss-meta-uid: 10001
+content-md5: BS5u252sewsYt0KT7h49vw==
+x-oss-server-time: 6
+ali-swift-global-savetime: 1797670317
+x-site-cache-status: MISS
+x-swift-savetime: Sat, 19 Dec 2026 08:51:57 GMT
+x-swift-cachetime: 60
+cache-control: max-age=60
+timing-allow-origin: *
+eagleid: 9b66829717976703166444114e
+
+<?xml version="1.0" encoding="utf-8"?>
+<TempAlert xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <System>
+    <SysAuthor>SMG-CPT</SysAuthor>
+    <SysPubdate>2026-12-19 06:45:00  GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <TempAlertReport>
+      <Status>1</Status>
+      <Inforce>cold</Inforce>
+      <Telegram>1</Telegram>
+      <ValidFor>2026-12-19 06:50  GMT+8</ValidFor>
+      <Title>
+        <Chinese>黃色低溫提示</Chinese>
+        <Portuguese>Alerta para temperaturas baixas, amarelo</Portuguese>
+        <English>Yellow cold weather alert</English>
+      </Title>
+      <Description>
+        <Chinese>預料本澳未來數日天氣持續寒冷，市民尤其是長者、幼兒及長期病患者應適當添衣，注意保暖。 (於 2026年12月19日06時50分 更新)</Chinese>
+        <Portuguese>Nos próximos dias, prevê-se que o tempo na região seja frio. Aconselha-se à população, particularmente, aos idosos, crianças e às pessoas com doenças crónicas que prestem atenção às condições meteorológicas e se agasalhem bem. ( Data de actualização: 2026-12-19 06H50 )</Portuguese>
+        <English>It is expected to be cold in Macao continuously in the next couple of days. The public, especially the elderly, children and persons with chronic illnesses are advised to put on more clothes to keep warm. ( Update Time: 2026-12-19 06H50 )</English>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+        <redirectURL>
+          <Chinese>/zh/subpage/232/page/350</Chinese>
+          <English>/en/subpage/232/page/350</English>
+          <Portuguese>/pt/subpage/232/page/350</Portuguese>
+        </redirectURL>
+      </Description>
+      <ShortDescription>
+        <Chinese>氣象局已發出黃色低溫提示，預料本澳未來數日天氣持續寒冷，請市民適當添衣，注意保暖。</Chinese>
+        <Portuguese>O Alerta para temperaturas baixas, amarelo foi emitido. Nos próximos dias, prevê-se que o tempo na região seja frio. Aconselha-se à população que prestem atenção às condições meteorológicas e se agasalhem bem.</Portuguese>
+        <English>The yellow cold weather alert was issued by SMG. It is expected to be cold in Macao continuously in the next couple of days. The public are advised to put on more clothes to keep warm.</English>
+      </ShortDescription>
+      <TTS>
+        <Chinese>氣象局已發出黃色低溫提示，預料本澳未來數日天氣持續寒冷，請市民適當添衣，注意保暖。</Chinese>
+        <Portuguese>O Alerta para temperaturas baixas, amarelo foi emitido. Nos próximos dias, prevê-se que o tempo na região seja frio. Aconselha-se à população que prestem atenção às condições meteorológicas e se agasalhem bem.</Portuguese>
+        <English>The yellow cold weather alert was issued by SMG. It is expected to be cold in Macao continuously in the next couple of days. The public are advised to put on more clothes to keep warm.</English>
+      </TTS>
+      <Icon>
+        <IconURL>https://cdn.dsmg.gov.mo/assets/icons/cold.png</IconURL>
+      </Icon>
+    </TempAlertReport>
+    <Complementary>
+      <Tips>
+        <Chinese>建議公眾注意以下事項： 
+		1. 增添適當的禦寒衣物。
+		2. 日夜溫差可能較大，需注意早晚低溫。
+		3. 留意寒冷天氣可能引致低溫症、呼吸道或心血管等疾病，尤其長者、幼兒、孕婦及長期病患。
+		4. 使用熱水器或電暖爐等器具時應注意室內空氣流通及使用安全。
+		5. 有需要人士可向有關社福單位查詢求助。</Chinese>
+        <Portuguese>Recomendações:
+		1. Deve agasalhar-se bem.
+		2. Preste atenção às temperaturas baixas pela manhã e à noite.
+		3. Tenha atenção que o tempo frio pode causar hipotermia, doenças respiratórias ou cardiovasculares, especialmente, em idosos, crianças, grávidas e pessoas com doenças crónicas.
+		4. Preste atenção à circulação de ar no interior de casa e à segurança, ao utilizar aparelhos como esquentadores a gás ou aquecedores eléctricos.
+		5. Pessoas com necessidades podem solicitar ajuda a instituições de solidariedade social.</Portuguese>
+        <English>Members of the public should note the following:
+		1. Wear warm clothing appropriately.
+		2. Large temperature difference between day and night. Beware of the cold weather in the morning and evening.
+		3. Cold weather could trigger hypothermia, respiratory or cardiovascular diseases, especially among the elderly, children, pregnant women, and persons with chronic illnesses.
+		4. Use heaters with care and maintain indoor ventilation.
+		5. Consult social welfare services if necessary.</English>
+      </Tips>
+      <Other>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Other>
+    </Complementary>
+  </Custom>
+</TempAlert>
