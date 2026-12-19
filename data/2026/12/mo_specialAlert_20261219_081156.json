@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+content-length: 1102
+set-cookie: acw_tc=0819529917976391159172732d370e122be163d9738bf2427d56b67874;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=0819529917976391159172732d370e122be163d9738bf2427d56b67874;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Sat, 19 Dec 2026 00:11:56 GMT
+last-modified: Fri, 18 Dec 2026 23:39:05 GMT
+vary: Accept-Encoding
+vary: Origin
+via: ens-cache1.us26[218,0,DP], ens-cache1.us26[218,218,200-0,M], ens-cache5.us26[219,0]
+x-oss-request-id: 6B25CBCC36F3BB3234610D43
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 7718891963520716099
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgYCAxoKMrpQaIiAwNGFlMjhmNjFlOTQ0NjA5YTA5Y2Y2MjUyZDliNmI0ZQ--
+content-md5: fVHiM1t59mwa2TJ4jdeL8g==
+x-oss-server-time: 9
+ali-swift-global-savetime: 1797639116
+x-site-cache-status: MISS
+x-swift-savetime: Sat, 19 Dec 2026 00:11:56 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 0819529917976391159172732d
+
+{"updateTime":"2026-12-19 07:39:05","specialAlert":[{"slug":"specialInfo2","updatedAt":"2026-12-19 07:40","validFor":"2026-12-19 07:40:00","signalChangeAt":null,"inforce":"","title":"特别天气信息","eventTitle":"特别天气信息","event":"气象局已发出特别天气信息","eventCode":"1-1","description":"预料一股冬季季风将于今日(12月19日)日间抵达广东沿岸，届时本澳雨势渐转频密，随后北风将会增强，风力达6级及有阵风，晚间气温显著下降；预料回归纪念日(20日)及下周一(21日)天气寒冷，最低气温约为摄氏8度或以下，温度体感会较实际温度更低。请市民留意天气变化，注意保暖。","shortDescription":"","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/all_alert.png","tips":"","other":""},{"slug":"temperatureAlert","updatedAt":"2026-12-19 06:50","validFor":"2026-12-19 06:50:00","signalChangeAt":null,"inforce":"cold","title":"黄色低温提示","eventTitle":"","event":"","eventCode":"","description":"预料本澳未来数日天气持续寒冷，市民尤其是长者、幼儿及长期病患者应适当添衣，注意保暖。","shortDescription":"气象局已发出黄色低温提示，预料本澳未来数日天气持续寒冷，请市民适当添衣，注意保暖。","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/cold.png","tips":"建议公众注意以下事项： \n\t\t1. 增添适当的御寒衣物。\n\t\t2. 日夜温差可能较大，需注意早晚低温。\n\t\t3. 留意寒冷天气可能引致低温症、呼吸道或心血管等疾病，尤其长者、幼儿、孕妇及长期病患。\n\t\t4. 使用热水器或电暖炉等器具时应注意室内空气流通及使用安全。\n\t\t5. 有需要人士可向有关社福单位查询求助。","other":""},{"slug":"tempDropAlert","updatedAt":"2026-12-18 17:15","validFor":"2026-12-18 17:15:00","signalChangeAt":null,"inforce":"3","title":"降温提示","eventTitle":"","event":"","eventCode":"","description":"预料本澳48小时内气温将大幅显著下降，请市民留意气温的急剧变化，及时添衣注意保暖。","shortDescription":"","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/tempdrop.png","tips":"","other":""}]}
