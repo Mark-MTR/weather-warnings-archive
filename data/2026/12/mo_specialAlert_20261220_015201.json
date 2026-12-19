@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+content-length: 934
+set-cookie: acw_tc=2ff6169d17977027204153600ee48603cc79ac5e079edfde24020b64cc;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6169d17977027204153600ee48603cc79ac5e079edfde24020b64cc;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Sat, 19 Dec 2026 17:52:01 GMT
+last-modified: Sat, 19 Dec 2026 16:07:27 GMT
+vary: Accept-Encoding
+vary: Origin
+via: ens-cache1.us27[831,0,DP], ens-cache1.us27[833,832,200-0,M], ens-cache9.us27[833,0]
+x-oss-request-id: 6B26C441E555C93238DE74D2
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 9935531468123214286
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgYCAxuKdvJQaIiAwYTMxNTM4ODlmNmY0MjY3YWU3MjhlN2U3ZDEyODIxNw--
+content-md5: 3buNoQh01X25+u1JfyLJag==
+x-oss-server-time: 8
+ali-swift-global-savetime: 1797702721
+x-site-cache-status: MISS
+x-swift-savetime: Sat, 19 Dec 2026 17:52:01 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 2ff6169d17977027204153600e
+
+{"updateTime":"2026-12-20 00:07:27","specialAlert":[{"slug":"specialInfo2","updatedAt":"2026-12-20 00:05","validFor":"2026-12-20 00:05:00","signalChangeAt":null,"inforce":"","title":"特别天气信息","eventTitle":"特别天气信息","event":"气象局已发出特别天气信息","eventCode":"1-1","description":"受强烈冬季季风影响，本澳北风较强，风力达6级及有阵风，预料今明两日(20、21日)天气寒冷，最低气温约为摄氏8度或以下，温度体感会较实际温度更低。请市民留意天气变化，注意保暖。","shortDescription":"","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/all_alert.png","tips":"","other":""},{"slug":"temperatureAlert","updatedAt":"2026-12-19 17:10","validFor":"2026-12-19 17:10:00","signalChangeAt":null,"inforce":"cold","title":"黄色低温提示","eventTitle":"","event":"","eventCode":"","description":"预料本澳未来数日天气持续寒冷，市民尤其是长者、幼儿及长期病患者应适当添衣，注意保暖。","shortDescription":"气象局已发出黄色低温提示，预料本澳未来数日天气持续寒冷，请市民适当添衣，注意保暖。","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/cold.png","tips":"建议公众注意以下事项： \n\t\t1. 增添适当的御寒衣物。\n\t\t2. 日夜温差可能较大，需注意早晚低温。\n\t\t3. 留意寒冷天气可能引致低温症、呼吸道或心血管等疾病，尤其长者、幼儿、孕妇及长期病患。\n\t\t4. 使用热水器或电暖炉等器具时应注意室内空气流通及使用安全。\n\t\t5. 有需要人士可向有关社福单位查询求助。","other":""}]}
