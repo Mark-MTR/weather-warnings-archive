@@ -257,8 +257,6 @@ def main():
     any_updated = False
     
     # 如果你在本地测，确保环境变量 CF_WORKER_SECRET 是真的
-    if not CF_WORKER_SECRET or CF_WORKER_SECRET == "你的默认测试密码":
-        print("[提示] 正在使用默认测试密码，如果在 GitHub Actions 上运行请确保配置了 Secrets。")
 
     for api_name, api_config in APIS.items():
         if fetch_and_save(api_name, api_config, cache):
