@@ -1,0 +1,15 @@
+HTTP/2 200 
+date: Sun, 20 Dec 2026 02:32:00 GMT
+content-type: application/json; charset=utf-8
+vary: Accept-Encoding
+access-control-allow-origin: *
+server: HKO
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+referrer-policy: no-referrer-when-downgrade
+content-security-policy: default-src 'self'; frame-ancestors 'self';
+referrer-policy: no-referrer-when-downgrade
+content-encoding: gzip
+
+{"swt":[{"desc":"受强烈冬季季候风影响，本港风势颇大。今明两日早晚寒冷，市区最低气温在10度左右，新界部分地区严寒，高地气温更会接近冰点，市民请注意保暖，并关顾长者及慢性病患者。由于高地及空旷地方风寒效应明显，市民特别是进行户外活动的人士请留意天气变化，注意安全及天文台发出的天气警告及提示信息。","updateTime":"2026-12-20T07:45:00+08:00"},{"desc":"预料本港吹偏北强风。市民应提防海面大浪可能带来的危险。","updateTime":"2026-12-20T09:45:00+08:00"}]}
