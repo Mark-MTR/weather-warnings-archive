@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+content-length: 933
+set-cookie: acw_tc=0819529817977399172025315d4b44ca30028012554f718b58fc28a2fa;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=0819529817977399172025315d4b44ca30028012554f718b58fc28a2fa;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+content-encoding: gzip
+date: Sun, 20 Dec 2026 04:11:57 GMT
+last-modified: Sun, 20 Dec 2026 03:24:39 GMT
+vary: Accept-Encoding
+vary: Origin
+via: ens-cache3.us26[227,0,DP], ens-cache3.us26[227,227,200-0,M], ens-cache4.us26[228,0]
+x-oss-request-id: 6B27558D55EA0639365A0753
+x-oss-cdn-auth: success
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 4612672013467661703
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgYCAjeT1xZQaIiAyZjdkNGYzZmIyMGU0NGFmOWVlZDliY2M0ZmU2NTJhNA--
+content-md5: V7vJsWkma1IQeSHwfuc4tw==
+x-oss-server-time: 24
+ali-swift-global-savetime: 1797739917
+x-site-cache-status: MISS
+x-swift-savetime: Sun, 20 Dec 2026 04:11:57 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 0819529817977399172025315d
+
+{"updateTime":"2026-12-20 11:24:39","specialAlert":[{"slug":"temperatureAlert","updatedAt":"2026-12-20 11:25","validFor":"2026-12-20 11:25:00","signalChangeAt":null,"inforce":"cold","title":"黄色低温提示","eventTitle":"","event":"","eventCode":"","description":"预料本澳未来数日天气持续寒冷，市民尤其是长者、幼儿及长期病患者应适当添衣，注意保暖。","shortDescription":"气象局已发出黄色低温提示，预料本澳未来数日天气持续寒冷，请市民适当添衣，注意保暖。","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/cold.png","tips":"建议公众注意以下事项： \n\t\t1. 增添适当的御寒衣物。\n\t\t2. 日夜温差可能较大，需注意早晚低温。\n\t\t3. 留意寒冷天气可能引致低温症、呼吸道或心血管等疾病，尤其长者、幼儿、孕妇及长期病患。\n\t\t4. 使用热水器或电暖炉等器具时应注意室内空气流通及使用安全。\n\t\t5. 有需要人士可向有关社福单位查询求助。","other":""},{"slug":"specialInfo2","updatedAt":"2026-12-20 07:40","validFor":"2026-12-20 07:40:00","signalChangeAt":null,"inforce":"","title":"特别天气信息","eventTitle":"特别天气信息","event":"气象局已发出特别天气信息","eventCode":"1-1","description":"受强烈冬季季风影响，本澳北风较强，风力达6级及有阵风，预料今明两日(20、21日)天气寒冷，最低气温约为摄氏8度或以下，温度体感会较实际温度更低。请市民留意天气变化，注意保暖。","shortDescription":"","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/all_alert.png","tips":"","other":""}]}
