@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: ESA
+content-type: application/json; charset=utf-8
+content-length: 787
+set-cookie: acw_tc=2ff6169717977351166863710eb82694c0d5b80db1f94a71b27e6546aa;path=/;HttpOnly;Max-Age=3600
+set-cookie: cdn_sec_tc=2ff6169717977351166863710eb82694c0d5b80db1f94a71b27e6546aa;path=/;HttpOnly;Max-Age=3600
+strict-transport-security: max-age=15552000
+date: Sun, 20 Dec 2026 02:51:57 GMT
+etag: "3AB7F8A3A086C74DBBE427553AC256B5"
+last-modified: Sat, 19 Dec 2026 20:56:08 GMT
+vary: Origin
+via: ens-cache1.us27[901,0,DP], ens-cache1.us27[903,909,200-0,M], ens-cache3.us27[936,0]
+x-oss-request-id: 6B2742CD1F856333351860BD
+x-oss-cdn-auth: success
+accept-ranges: bytes
+x-oss-object-type: Normal
+x-oss-hash-crc64ecma: 3025352638364526758
+x-oss-storage-class: Standard
+x-oss-version-id: CAEQ_gUYgYDA3bCuwJQaIiA3MjgzMTE0NTY5NGQ0YmE0YWViZDY4ZTQ3Zjg0MjQwYg--
+content-md5: Orf4o6CGx0275CdVOsJWtQ==
+x-oss-server-time: 59
+ali-swift-global-savetime: 1797735117
+x-site-cache-status: MISS
+x-swift-savetime: Sun, 20 Dec 2026 02:51:57 GMT
+x-swift-cachetime: 10
+timing-allow-origin: *
+eagleid: 2ff6169717977351166863710e
+
+{"updateTime":"2026-12-20 04:56:08","monsoonWarning":{"action":"INFORCE","slug":"monsoon","tcId":null,"smgId":null,"updatedAt":"2026-12-20 05:00","issuedAt":"2026-12-20 05:00","showDateTime":"2026-12-19 18:10","signalChangeAt":null,"validFor":null,"status":1,"inforce":"","headmsg":null,"warncode":"","title":" 强烈季候风信号 （黑球）","misc":"","description":"强烈季候风(即黑球)信号仍然生效。现时跨海大桥风力间中达到强风程度及有阵风，呼吁大桥使用者注意安全，电单车驾驶者请使用西湾大桥或澳门大桥电单车专道进行往返。","iconUrl":"https://cdn.dsmg.gov.mo/uploads/media/warning/monsoon.png","tips":"","other":"","precautions":"","affectedAreasMacao":"","affectedAreasTaipa":"","affectedAreasColoane":""}}
