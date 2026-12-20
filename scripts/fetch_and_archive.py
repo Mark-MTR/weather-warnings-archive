@@ -12,8 +12,8 @@ from datetime import datetime
 # ================= 配置区 =================
 # 从环境变量读取 Cloudflare Worker 配置（GitHub Actions 会在 Secrets 中注入）
 # 如果本地测试，可以在这里填入你的真实 URL 和密码，或者通过命令行 set 设置
-CF_WORKER_URL = os.environ.get("CF_WORKER_URL")
-CF_WORKER_SECRET = os.environ.get("CF_WORKER_SECRET")
+# CF_WORKER_URL = os.environ.get("CF_WORKER_URL")
+# CF_WORKER_SECRET = os.environ.get("CF_WORKER_SECRET")
 
 APIS = {
     "szWarn_all": {
@@ -127,61 +127,37 @@ def add_cache_buster(url: str) -> str:
 def fetch_content(url, method, headers, body, api_name):
     variants = [("with-buster", True), ("url-only", False)] if method == "GET" else [("url-only", False)]
 
-    worker_url = CF_WORKER_URL.strip() if CF_WORKER_URL else ""
-    worker_secret = CF_WORKER_SECRET.strip() if CF_WORKER_SECRET else ""
-    
-    if not worker_url:
-        print(f"[致命错误] CF_WORKER_URL 未配置！", file=sys.stderr)
-        return None
-    if not worker_url.startswith("http"):
-        worker_url = "https://" + worker_url
-    base_url = worker_url.rstrip("/")
-
     for variant_name, use_buster in variants:
         for attempt in range(1, MAX_RETRIES + 1):
             req_url = add_cache_buster(url) if use_buster else url
-            is_cf_worker = False
-
-            # === 拦截深圳气象局请求 ===
-            if "121.com.cn" in req_url:
-                is_cf_worker = True
-                target_url_for_worker = req_url
-                req_url = f"{base_url}/"
-                # 不用再往 headers 加密钥了，待会放在 body 里
-                headers.pop("X-Relay-Secret", None)
 
             print(f"[调试] {api_name} 实际请求 URL: {req_url}")
 
-            # 构建 curl 命令
-            cmd = ["curl", "-s", "-S", "-L", "--compressed", "-i"]
-            
-            # 如果是走 Cloudflare Worker，改为 POST 并发送 JSON
-            if is_cf_worker:
+            # 注意：不要再加 -i，否则会把 HTTP 响应头存进 JSON
+            cmd = ["curl", "-s", "-S", "-L", "--compressed"]
+
+            for k, v in headers.items():
+                cmd.extend(["-H", f"{k}: {v}"])
+
+            if method == "POST":
                 cmd.extend(["-X", "POST"])
-                cmd.extend(["-H", "Content-Type: application/json"])
-                payload = json.dumps({"target": target_url_for_worker, "secret": worker_secret})
-                cmd.extend(["-d", payload])
-            else:
-                # 原本的普通 GET 请求逻辑
-                for k, v in headers.items():
-                    cmd.extend(["-H", f"{k}: {v}"])
-                if method == "POST":
-                    cmd.extend(["-X", "POST"])
-                    if body is not None:
-                        if not any(k.lower() == 'content-type' for k in headers):
-                            cmd.extend(["-H", "Content-Type: application/json"])
-                        cmd.extend(["-d", json.dumps(body)])
-            
-            # 附加 HTTP 状态码
+                if body is not None:
+                    if not any(k.lower() == "content-type" for k in headers):
+                        cmd.extend(["-H", "Content-Type: application/json"])
+                    cmd.extend(["-d", json.dumps(body)])
+
             cmd.extend(["-w", "\n---CURL_HTTP_CODE:%{http_code}---"])
             cmd.append(req_url)
-            
-            # 后面的解析逻辑保持不变 ...
-            
+
             try:
-                process = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', timeout=REQUEST_TIMEOUT)
-                # ... 后面的代码保持原样，不需要改动 ...
-                
+                process = subprocess.run(
+                    cmd,
+                    capture_output=True,
+                    text=True,
+                    encoding="utf-8",
+                    timeout=REQUEST_TIMEOUT,
+                )
+
                 if process.returncode != 0:
                     err = process.stderr.strip()
                     print(f"[错误] {api_name} 抓取失败（{variant_name} 第 {attempt}/{MAX_RETRIES} 次）: curl 退出码 {process.returncode} {err}", file=sys.stderr)
@@ -189,11 +165,10 @@ def fetch_content(url, method, headers, body, api_name):
                         time.sleep(RETRY_BACKOFF * attempt)
                         continue
                     break
-                
+
                 output = process.stdout
                 http_code = ""
-                
-                # 分离 HTTP 状态码和正文
+
                 if "---CURL_HTTP_CODE:" in output:
                     content, code_part = output.rsplit("---CURL_HTTP_CODE:", 1)
                     http_code = code_part.replace("-", "").strip()
@@ -201,27 +176,22 @@ def fetch_content(url, method, headers, body, api_name):
                         content = content[:-1]
                 else:
                     content = output
-                
-                # 判断状态码
+
                 if http_code and not http_code.startswith("2"):
                     print(f"[错误] {api_name} 返回 HTTP {http_code}（{variant_name} 第 {attempt}/{MAX_RETRIES} 次）", file=sys.stderr)
-                    
-                    # 新增下面这一行，打印出服务器返回的详细内容
-                    print(f"[详细报错内容] {content[:200]}", file=sys.stderr) 
-                    
+                    print(f"[详细报错内容] {content[:200]}", file=sys.stderr)
                     if attempt < MAX_RETRIES:
                         time.sleep(RETRY_BACKOFF * attempt)
                         continue
                     break
-                
-                # 空内容检测
+
                 if not content or not content.strip():
                     print(f"[警告] {api_name} 返回空内容（{variant_name} 第 {attempt} 次）")
                     if attempt < MAX_RETRIES:
                         time.sleep(RETRY_BACKOFF * attempt)
                         continue
                     break
-                
+
                 return content
 
             except subprocess.TimeoutExpired:
