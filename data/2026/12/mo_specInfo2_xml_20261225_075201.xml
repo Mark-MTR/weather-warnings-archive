@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SpecialInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" SpecType="2">
+  <System>
+    <SysAuthor>SMG-CPT</SysAuthor>
+    <SysPubdate>2026-12-25 07:38 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <SpecialInfoReport>
+      <Inforce>1</Inforce>
+      <wx_group_push>default</wx_group_push>
+      <ValidFor>2026-12-25 07:40</ValidFor>
+      <ExpireIn Unit="Hour"/>
+      <Title>
+        <Chinese>特別天氣信息</Chinese>
+        <Portuguese>Informação meteorológica especial</Portuguese>
+        <English>Special Weather Information</English>
+      </Title>
+      <Event>
+        <Chinese>氣象局已發出特別天氣信息</Chinese>
+        <Portuguese>Foi emitido um aviso meteorológico especial.</Portuguese>
+        <English>The special weather advisory has been issued.</English>
+        <Code>1-1</Code>
+        <SigUpdate>0</SigUpdate>
+        <Icon></Icon>
+      </Event>
+      <Description>
+        <Chinese>預料一股冬季季風將於今日(12月25日)初時抵達廣東沿岸，屆時本澳有幾陣微雨，隨後北風將會增強，風力達6級及有陣風，晚間氣溫開始下降；預料週六至下週一(26至28日)天氣寒冷及極為乾燥，最低氣溫約為攝氏8度，溫度體感會較實際溫度更低。請市民留意天氣變化，注意保暖。(於 2026年12月25日07時40分 更新)</Chinese>
+        <Portuguese>Prevê-se que uma monção de Inverno atinja o litoral de Guangdong no início do dia de hoje (25 de Dezembro), altura em que se registarão alguns períodos de chuvisco em Macau. Posteriormente, o vento de norte irá intensificar-se, atingindo força 6 com rajadas, e a temperatura começará a descer durante a noite. Prevê-se que, entre sábado e segunda-feira da próxima semana (de 26 a 28), o tempo esteja frio e extremamente seco, com a temperatura mínima em torno de 8 °C, sendo a sensação térmica inferior à temperatura real. Apela-se aos cidadãos para que acompanhem a evolução do tempo e para que adoptem medidas de prevenção contra o frio.( Data de actualização: 2026-12-25 07H40 )</Portuguese>
+        <English>The winter monsoon is expected to arrive at Southern China coastal area in the early morning today (25th December). Light rain is expected in Macao, followed by strengthening northerly winds reaching Force 6 with gusts. Temperatures will begin to drop in the evening. It is forecast to be cold and very dry from Saturday to next Monday (26th to 28th December), with minimum temperatures of around 8 degrees Celsius. The wind chill effect will make it feel even colder than the actual temperature. The public is advised to pay attention to weather changes and take appropriate measures.( Update Time: 2026-12-25 07H40 )</English>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+      </Description>
+      <TTS>
+        <Chinese>預料一股冬季季風將於今日(12月25日)初時抵達廣東沿岸，屆時本澳有幾陣微雨，隨後北風將會增強，風力達6級及有陣風，晚間氣溫開始下降；預料週六至下週一(26至28日)天氣寒冷及極為乾燥，最低氣溫約為攝氏8度，溫度體感會較實際溫度更低。請市民留意天氣變化，注意保暖。(於 2026年12月25日07時40分 更新)</Chinese>
+        <Portuguese>Prevê-se que uma monção de Inverno atinja o litoral de Guangdong no início do dia de hoje (25 de Dezembro), altura em que se registarão alguns períodos de chuvisco em Macau. Posteriormente, o vento de norte irá intensificar-se, atingindo força 6 com rajadas, e a temperatura começará a descer durante a noite. Prevê-se que, entre sábado e segunda-feira da próxima semana (de 26 a 28), o tempo esteja frio e extremamente seco, com a temperatura mínima em torno de 8 °C, sendo a sensação térmica inferior à temperatura real. Apela-se aos cidadãos para que acompanhem a evolução do tempo e para que adoptem medidas de prevenção contra o frio.( Data de actualização: 2026-12-25 07H40 )</Portuguese>
+        <English>The winter monsoon is expected to arrive at Southern China coastal area in the early morning today (25th December). Light rain is expected in Macao, followed by strengthening northerly winds reaching Force 6 with gusts. Temperatures will begin to drop in the evening. It is forecast to be cold and very dry from Saturday to next Monday (26th to 28th December), with minimum temperatures of around 8 degrees Celsius. The wind chill effect will make it feel even colder than the actual temperature. The public is advised to pay attention to weather changes and take appropriate measures.( Update Time: 2026-12-25 07H40 )</English>
+      </TTS>
+    </SpecialInfoReport>
+  </Custom>
+</SpecialInfo>
