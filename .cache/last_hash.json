@@ -1,7 +1,7 @@
 {
   "szWarn_all": "ed076287532e86365e841e92bfc50d8c",
   "szAlarm": "ed076287532e86365e841e92bfc50d8c",
-  "hk_swt": "5c04cf9ee795e30b6065551a0db12e52",
+  "hk_swt": "c27e5dc7968ab9a03e2f3920cdc52c27",
   "mo_specInfo": "eaf3ca7d739f13e2e6e3316bbb3fbc6c",
   "mo_specInfo2": "826ff93701b05b3c0fa52c7c937b67d4",
   "mo_specInfo3": "55711f7e83c465291d3f0974f3b44d7f",
@@ -28,15 +28,15 @@
   "mo_TC_prob_xml": "4df24c0b2c9c2c728ee8da60ae79f597",
   "mo_hc_air_xml": "ae7b63c4f0bdd708eda9d99f052da8cd",
   "mo_tempDropAlert_xml": "3a18f4e258411e095885c79959544965",
-  "mo_temperatureAlert_xml": "da8dffe22aebfa63f1ce4acfd5eaed64",
+  "mo_temperatureAlert_xml": "32787fff8524091362b59a966f596c13",
   "mo_rainstormWarning": "cf8ff127638caed53cc769046c9f2330",
   "mo_thunderstormWarning": "ac0997904fcc33daf98f341004b518c3",
   "mo_stormsurgeWarning": "75a6d668d159f074df01b1cd528a11a6",
   "mo_typhoonWarning": "eff3df840c265639cf6cb8b9fcd5271e",
-  "mo_monsoonWarning": "031de38cfb75bb12bd1807e057ccaac9",
-  "mo_activeWarning": "60d1881bc6beb883c8b1b314fb35cea2",
+  "mo_monsoonWarning": "1cf463fdd9184edeafe8012b33ab02ce",
+  "mo_activeWarning": "824af016f0c02a08e1884682f215ef6a",
   "mo_invalidWarning": "47658c8be9c13e2975ddcf974d33e0a9",
   "mo_tsunamiWarning": "5f899799968015c5d1f17a8f51931544",
-  "mo_specialAlert": "ebb6edc84f59e473c5595f888702ceed",
+  "mo_specialAlert": "9f37c247bd1bf46dd87849f2c9e95ce2",
   "mo_fireRiskAlert_xml": "3b71095ba13b4f4c1f0ad9d5c4fee963"
 }
