@@ -28,7 +28,7 @@
   "mo_TC_prob_xml": "4df24c0b2c9c2c728ee8da60ae79f597",
   "mo_hc_air_xml": "ae7b63c4f0bdd708eda9d99f052da8cd",
   "mo_tempDropAlert_xml": "3a18f4e258411e095885c79959544965",
-  "mo_temperatureAlert_xml": "b4d9ae47f68a4e14c37e287d7f8a4791",
+  "mo_temperatureAlert_xml": "da8dffe22aebfa63f1ce4acfd5eaed64",
   "mo_rainstormWarning": "cf8ff127638caed53cc769046c9f2330",
   "mo_thunderstormWarning": "ac0997904fcc33daf98f341004b518c3",
   "mo_stormsurgeWarning": "75a6d668d159f074df01b1cd528a11a6",
@@ -37,6 +37,6 @@
   "mo_activeWarning": "60d1881bc6beb883c8b1b314fb35cea2",
   "mo_invalidWarning": "47658c8be9c13e2975ddcf974d33e0a9",
   "mo_tsunamiWarning": "5f899799968015c5d1f17a8f51931544",
-  "mo_specialAlert": "d69f20b0ef2eb371bf4a0bcee42c89cd",
+  "mo_specialAlert": "ebb6edc84f59e473c5595f888702ceed",
   "mo_fireRiskAlert_xml": "3b71095ba13b4f4c1f0ad9d5c4fee963"
 }
