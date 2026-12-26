@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TempAlert xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <System>
+    <SysAuthor>SMG-CPT</SysAuthor>
+    <SysPubdate>2026-12-26 17:09:00  GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <TempAlertReport>
+      <Status>1</Status>
+      <Inforce>verycold</Inforce>
+      <Telegram>1</Telegram>
+      <ValidFor>2026-12-26 17:10  GMT+8</ValidFor>
+      <Title>
+        <Chinese>橙色低溫提示</Chinese>
+        <Portuguese>Alerta para temperaturas baixas, laranja</Portuguese>
+        <English>Orange cold weather alert</English>
+      </Title>
+      <Description>
+        <Chinese>預料本澳12月27日天氣非常寒冷，請市民做好禦寒措施，注意保暖。 (於 2026年12月26日17時10分 更新)</Chinese>
+        <Portuguese>Prevê-se que no dia 27/12, o tempo na região seja muito frio. Aconselha-se à população tomar medidas contra o tempo frio e agasalhar-se bem. ( Data de actualização: 2026-12-26 17H10 )</Portuguese>
+        <English>It is expected to be very cold in Macao on 27/12. The public should take precautions against the cold weather. ( Update Time: 2026-12-26 17H10 )</English>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+        <redirectURL>
+          <Chinese>/zh/subpage/232/page/350</Chinese>
+          <English>/en/subpage/232/page/350</English>
+          <Portuguese>/pt/subpage/232/page/350</Portuguese>
+        </redirectURL>
+      </Description>
+      <ShortDescription>
+        <Chinese>氣象局已發出橙色低溫提示，預料本澳12月27日天氣非常寒冷，請市民做好禦寒措施，注意保暖。</Chinese>
+        <Portuguese>O Alerta para temperaturas baixas, laranja foi emitido. Prevê-se que no dia 27/12, o tempo na região seja muito frio. Aconselha-se à população tomar medidas contra o tempo frio e agasalhar-se bem.</Portuguese>
+        <English>The orange cold weather alert was issued by SMG. It is expected to be very cold in Macao on 27/12. The public should take precautions against the cold weather.</English>
+      </ShortDescription>
+      <TTS>
+        <Chinese>氣象局已發出橙色低溫提示，預料本澳12月27日天氣非常寒冷，請市民做好禦寒措施，注意保暖。</Chinese>
+        <Portuguese>O Alerta para temperaturas baixas, laranja foi emitido. Prevê-se que no dia 27/12, o tempo na região seja muito frio. Aconselha-se à população tomar medidas contra o tempo frio e agasalhar-se bem.</Portuguese>
+        <English>The orange cold weather alert was issued by SMG. It is expected to be very cold in Macao on 27/12. The public should take precautions against the cold weather.</English>
+      </TTS>
+      <Icon>
+        <IconURL>https://cdn.dsmg.gov.mo/assets/icons/verycold.png</IconURL>
+      </Icon>
+    </TempAlertReport>
+    <Complementary>
+      <Tips>
+        <Chinese>請公眾注意以下事項： 
+		1. 增添禦寒衣物及做好家居保暖等防寒措施。
+		2. 留意嚴寒天氣容易引發低溫症、呼吸道或心血管等疾病，尤其長者、幼兒、孕婦及長期病患。
+		3. 使用熱水器或電暖爐等器具時應注意室內空氣流通及使用安全。
+		4. 有需要人士可向有關社福單位查詢求助。</Chinese>
+        <Portuguese>Recomendações:
+		1. Deve agasalhar-se bem e tomar medidas contra o tempo frio.
+		2. Tenha atenção que o tempo frio pode causar hipotermia, doenças respiratórias ou cardiovasculares, especialmente, em idosos, crianças, grávidas e pessoas com doenças crónicas.
+		3. Preste atenção à circulação de ar no interior de casa e à segurança, ao utilizar aparelhos como esquentadores a gás ou aquecedores eléctricos.
+		4. Pessoas com necessidades podem solicitar ajuda a instituições de solidariedade social.</Portuguese>
+        <English>Members of the public should note the following:
+		1. Take precautions against the cold weather. Wear more clothes and keep indoors warm.
+		2. The very cold weather could easily trigger hypothermia, respiratory or cardiovascular diseases, especially among the elderly, children, pregnant women, and persons with chronic illnesses.
+		3. Use heaters with care and maintain indoor ventilation.
+		4. Consult social welfare services if necessary.</English>
+      </Tips>
+      <Other>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Other>
+    </Complementary>
+  </Custom>
+</TempAlert>
