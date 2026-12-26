@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<InfoAlert xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="InfoAlert.xsd">
+  <System>
+    <SysAuthor>SMG-CPT</SysAuthor>
+    <SysPubdate>2026-12-26 17:35 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <InfoAlertReport>
+      <Inforce>1</Inforce>
+      <grade>101</grade>
+      <ValidFor>2026-12-26 17:35</ValidFor>
+      <Title>
+        <Chinese>空氣質量特別提示</Chinese>
+        <Portuguese>Alerta de Qualidade do Ar</Portuguese>
+        <English>Air Quality Alert</English>
+      </Title>
+      <Description>
+        <Chinese>預料今晚至明日本澳之空氣質量會達至不良水平；患有呼吸系統疾病或心臟病人士、孕婦、兒童及長者應盡量減少戶外劇烈活動，以及在戶外逗留的時間，如交通繁忙地方。(於 2026年12月26日17時35分 更新)</Chinese>
+        <Portuguese>Espera-se que, entre esta noite e amanhã, o nível da qualidade do ar seja insalubre. Pessoas com doenças cardíacas ou respiratórias, grávidas, crianças e idosos são aconselhadas a reduzir ao mínimo as actividades extenuantes e o tempo de permanência ao ar livre, nomeadamente, áreas com tráfego intenso.( Data de actualização: 2026-12-26 17H35 )</Portuguese>
+        <English>The air quality level is expected to be bad tonight and tomorrow. People with existing heart or respiratory illnesses, pregnant women, children and elderly are advised to reduce to the minimum outdoor strenuous activities, and the time of staying outdoor, such as areas with heavy traffic.( Update Time: 2026-12-26 17H35 )</English>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+        <redirectURL>
+          <Chinese>https://www.dsmg.gov.mo/zh-hant/air-quality-index</Chinese>
+          <English>https://www.dsmg.gov.mo/en/air-quality-index</English>
+          <Portuguese>https://www.dsmg.gov.mo/pt/air-quality-index</Portuguese>
+        </redirectURL>
+      </Description>
+      <TTS>
+        <Chinese>預料今晚至明日本澳之空氣質量會達至不良水平；患有呼吸系統疾病或心臟病人士、孕婦、兒童及長者應盡量減少戶外劇烈活動，以及在戶外逗留的時間，如交通繁忙地方。</Chinese>
+        <Portuguese>Espera-se que, entre esta noite e amanhã, o nível da qualidade do ar seja insalubre. Pessoas com doenças cardíacas ou respiratórias, grávidas, crianças e idosos são aconselhadas a reduzir ao mínimo as actividades extenuantes e o tempo de permanência ao ar livre, nomeadamente, áreas com tráfego intenso.</Portuguese>
+        <English>The air quality level is expected to be bad tonight and tomorrow. People with existing heart or respiratory illnesses, pregnant women, children and elderly are advised to reduce to the minimum outdoor strenuous activities, and the time of staying outdoor, such as areas with heavy traffic.</English>
+      </TTS>
+      <Icon>
+        <IconURL>
+          <Chinese>https://www.dsmg.gov.mo/uploads/media/page/c_bad.png</Chinese>
+          <English>https://www.dsmg.gov.mo/uploads/media/page/e_bad.png</English>
+          <Portuguese>https://www.dsmg.gov.mo/uploads/media/page/p_bad.png</Portuguese>
+        </IconURL>
+      </Icon>
+    </InfoAlertReport>
+    <Complementary>
+      <Tips>
+        <Chinese>建議採取的預防措施:患有呼吸系統疾病或心臟病人士、孕婦、兒童及長者應盡量減少戶外劇烈活動，以及在戶外逗留的時間，特別在交通繁忙地方。</Chinese>
+        <Portuguese>Acções Preventivas Sugeridas:Pessoas com doenças cardíacas ou respiratórias, grávidas, crianças e idosos são aconselhadas a reduzir ao mínimo as actividades extenuantes e o tempo de permanência ao ar livre, especialmente em áreas com tráfego intenso.</Portuguese>
+        <English>Suggested Precautionary Actions:People with existing heart or respiratory illnesses, pregnant woman, children and elderly are advised to reduce to the minimum outdoor strenuous activities, and the time of staying outdoor, especially in areas with heavy traffic.</English>
+      </Tips>
+      <Other>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Other>
+    </Complementary>
+  </Custom>
+</InfoAlert>
