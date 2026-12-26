@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FireRiskAlert xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <System>
+    <SysAuthor>SMG-DDI</SysAuthor>
+    <SysPubdate>2026-12-26 09:13:00 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <FireRiskAlertReport>
+      <Status>1</Status>
+      <Inforce>2</Inforce>
+      <Telegram>1</Telegram>
+      <ValidFor>2026-12-26 09:15 GMT+8</ValidFor>
+      <Title>
+        <Chinese>火災風險提示</Chinese>
+        <Portuguese>Alerta de Risco de Incêndio</Portuguese>
+        <English>Fire Risk Alert</English>
+      </Title>
+      <Description>
+        <Chinese>預料本澳今日天氣乾燥，火災風險高，請市民留意家居電器及外出時的用火安全，小心防火。 (於 2026年12月26日09時15分 更新)</Chinese>
+        <Portuguese>Prevê-se tempo seco em Macau hoje, com estas condições o risco de incêndio é alto. Recomendações imediatas: Utilize equipamentos domésticos elétricos em segurança para evitar curto-circuitos, adopte medidas preventivas para reduzir o risco de incêndios. ( Data de actualização: 2026-12-26 09H15 )</Portuguese>
+        <English>Dry weather is expected in Macao today; under these conditions, the fire risk is high. Recommendations: Use household electrical appliances safely to prevent short circuits; take preventive measures to reduce the risk of fires. ( Update Time: 2026-12-26 at 09H15 )</English>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+        <redirectURL>
+          <Chinese>/zh-hant/fire-risk-alert</Chinese>
+          <English>/en/fire-risk-alert</English>
+          <Portuguese>/pt/fire-risk-alert</Portuguese>
+        </redirectURL>
+      </Description>
+      <ShortDescription>
+        <Chinese>氣象局已發出火災風險提示，預料本澳今日天氣乾燥，火災風險高，請市民小心防火。</Chinese>
+        <Portuguese>A DSMG emitiu o Alerta de Risco de Incêndio. Prevê-se tempo seco em Macau hoje, com estas condições o risco de incêndio é alto. Recomendações imediatas: Adopte medidas preventivas para reduzir o risco de incêndios.</Portuguese>
+        <English>The DSMG has issued a Fire Risk Alert. Dry weather is expected in Macao today; under these conditions, the fire risk is high. Please take preventive measures to reduce the risk of fires.</English>
+      </ShortDescription>
+      <TTS>
+        <Chinese>氣象局已發出火災風險提示，預料本澳今日天氣乾燥，火災風險"高"，請市民小心防火。</Chinese>
+        <Portuguese>A DSMG emitiu o Alerta de Risco de Incêndio. Prevê-se tempo seco em Macau hoje, com estas condições o risco de incêndio é alto. Recomendações imediatas: Adopte medidas preventivas para reduzir o risco de incêndios.</Portuguese>
+        <English>The DSMG has issued a Fire Risk Alert. Dry weather is expected in Macao today; under these conditions, the fire risk is high. Please take preventive measures to reduce the risk of fires.</English>
+      </TTS>
+      <Icon>
+        <IconURL>https://cdn.dsmg.gov.mo/assets/icons/fireRiskAlert.png</IconURL>
+      </Icon>
+    </FireRiskAlertReport>
+    <Complementary>
+      <Tips>
+        <Chinese>建議公眾注意以下事項：
+1.定期檢查及保養電器設備，避免電線老化或短路引發火警。
+2.冥鏹及香燭應在合適器皿內焚化，注意爐火使用安全，切勿留下未徹底熄滅的火種。
+3.保持大廈走廊及樓梯暢通，切勿堆放雜物阻礙逃生，保持防煙門常關。
+4.確保工作場所或家居的滅火筒處於有效狀態及隨手可得。
+5.進行郊遊活動時，切勿隨意丟棄未熄滅的火柴或煙頭。
+6.避免在強風下進行任何形式的露天焚燒，如垃圾或雜草。
+7.發現任何煙霧或火警跡象，應立即致電緊急熱線通報。</Chinese>
+        <Portuguese>Recomenda-se ao público que preste atenção aos seguintes pontos:
+1. Inspeccione e faça a manutenção regular de aparelhos eléctricos; evite incêndios causados pelo envelhecimento de instalações eléctricas e por curto-circuitos.
+2. Queime papéis votivos e incensos em locais apropriados; não deixe brasas ou fogueiras sem supervisão e adopte medidas preventivas para reduzir o risco de incêndios.
+3. Mantenha os corredores e as escadas desobstruídos; não acumule objectos em vias de evacuação e certifique-se que as portas corta-fogo estão sempre fechadas.
+4. Assegure-se que os equipamentos de combate a incêndios no local de trabalho e em casa estão sempre disponíveis e actualizados.
+5. Apague correctamente pontas de cigarro ou outras fontes de ignição nos passeios ao ar livre.
+6. Não realize queimadas (lixo ou ervas secas) em dias de vento forte.
+7. Em caso de fumo ou sinais de incêndio; contacte imediatamente os serviços de emergência.</Portuguese>
+        <English>The public is advised to pay attention to the following points:
+1. Regularly inspect and maintain electrical appliances to prevent fires caused by aging wiring and short circuits.
+2. Burn joss paper and incense sticks in a suitable container. Pay attention to fire safety, and never leave any unextinguished fires behind.
+3. Ensure that hallways and stairways remain clear, never pile up items in them. Always keep fire doors closed.
+4. Ensure that fire extinguishers are valid and easily accessible in workplaces or homes.
+5. Never throw away unextinguished matches or cigarette butts during outdoor activities.
+6. Avoid open burnings (such as rubbish or grass) in strong winds.
+7. If you notice any smoke or signs of fire, please contact the emergency hotline immediately.</English>
+      </Tips>
+      <Other>
+        <Chinese/>
+        <Portuguese/>
+        <English/>
+      </Other>
+    </Complementary>
+  </Custom>
+</FireRiskAlert>
