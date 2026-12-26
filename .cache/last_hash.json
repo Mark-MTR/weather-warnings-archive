@@ -21,12 +21,12 @@
   "mo_TCprob": "16ba783d2aede76395438d090718daef",
   "szWarnPre": "ed076287532e86365e841e92bfc50d8c",
   "mo_specInfo_xml": "ff64987d07ee333c7ff8c2d21ba4de39",
-  "mo_specInfo2_xml": "15ee453d1ba3c8f2852bd811b3c42826",
+  "mo_specInfo2_xml": "2b7eaf51d314701e825a2dd6ff2e2593",
   "mo_specInfo3_xml": "9f31de52ebf099c9742c23aa82fe2d5d",
   "mo_specInfo4_xml": "1b9e04f7f5d02dbc1f36d03f108b26a0",
   "mo_SS_prob_xml": "68444da0d02d8e5afb3db6c4e16a0f5e",
   "mo_TC_prob_xml": "4df24c0b2c9c2c728ee8da60ae79f597",
-  "mo_hc_air_xml": "b63422ef6aea90f70e0f313444dd9169",
+  "mo_hc_air_xml": "e40d0f54dda672ae772f02da17778236",
   "mo_tempDropAlert_xml": "5553f71b640f613e14b1d0b0f57fcf8c",
   "mo_temperatureAlert_xml": "e07da65d9b8da46a93ba4aa0793a0c52",
   "mo_rainstormWarning": "cf8ff127638caed53cc769046c9f2330",
@@ -37,6 +37,6 @@
   "mo_activeWarning": "9df42a7149f567e6c129d4101b302012",
   "mo_invalidWarning": "47658c8be9c13e2975ddcf974d33e0a9",
   "mo_tsunamiWarning": "5f899799968015c5d1f17a8f51931544",
-  "mo_specialAlert": "1cb84bea0343c4ce8ecda610998747f1",
+  "mo_specialAlert": "12edb9b819983ad2e09e0bb59cd89222",
   "mo_fireRiskAlert_xml": "1901e1e347bf30aff283731c67f8497d"
 }
