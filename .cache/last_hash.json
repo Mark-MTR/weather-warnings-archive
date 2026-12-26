@@ -21,7 +21,7 @@
   "mo_TCprob": "16ba783d2aede76395438d090718daef",
   "szWarnPre": "ed076287532e86365e841e92bfc50d8c",
   "mo_specInfo_xml": "ff64987d07ee333c7ff8c2d21ba4de39",
-  "mo_specInfo2_xml": "5b2f96cdee0854d1075cc0fbec8bc896",
+  "mo_specInfo2_xml": "442610deba60e0dfd0e6fb5d349cc7e7",
   "mo_specInfo3_xml": "9f31de52ebf099c9742c23aa82fe2d5d",
   "mo_specInfo4_xml": "1b9e04f7f5d02dbc1f36d03f108b26a0",
   "mo_SS_prob_xml": "68444da0d02d8e5afb3db6c4e16a0f5e",
@@ -37,6 +37,6 @@
   "mo_activeWarning": "426b3783529b657eff4e7f0414b2c2d9",
   "mo_invalidWarning": "47658c8be9c13e2975ddcf974d33e0a9",
   "mo_tsunamiWarning": "5f899799968015c5d1f17a8f51931544",
-  "mo_specialAlert": "8552b8efbac8184644b7c547b7bb7fd0",
-  "mo_fireRiskAlert_xml": "9f3b07cd46e9acdb8c2ec2989196ca81"
+  "mo_specialAlert": "163ac4cee2a6ec5a1a20c8773af3371a",
+  "mo_fireRiskAlert_xml": "befa25ebe9d30b138267f14ae84f9dd6"
 }

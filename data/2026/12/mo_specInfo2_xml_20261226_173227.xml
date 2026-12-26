@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SpecialInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" SpecType="2">
+  <System>
+    <SysAuthor>SMG-CPT</SysAuthor>
+    <SysPubdate>2026-12-26 17:29 GMT+8</SysPubdate>
+    <SysLanguage/>
+  </System>
+  <Custom>
+    <SpecialInfoReport>
+      <Inforce>1</Inforce>
+      <wx_group_push>default</wx_group_push>
+      <ValidFor>2026-12-26 17:30</ValidFor>
+      <ExpireIn Unit="Hour"/>
+      <Title>
+        <Chinese>特別天氣信息</Chinese>
+        <Portuguese>Informação meteorológica especial</Portuguese>
+        <English>Special Weather Information</English>
+      </Title>
+      <Event>
+        <Chinese>氣象局已發出特別天氣信息</Chinese>
+        <Portuguese>Foi emitido um aviso meteorológico especial.</Portuguese>
+        <English>The special weather advisory has been issued.</English>
+        <Code>1-1</Code>
+        <SigUpdate>0</SigUpdate>
+        <Icon></Icon>
+      </Event>
+      <Description>
+        <Chinese>受冬季季風影響，預料明日(12月27日) 天氣嚴寒及極為乾燥，最低氣溫約為攝氏7度，溫度體感會較實際溫度更低，日夜溫差較大；下週初氣溫逐漸回升。請市民留意天氣變化，注意保暖。(於 2026年12月26日17時30分 更新)</Chinese>
+        <Portuguese>Sob a influência da monção de Inverno, prevê-se que amanhã (27 de Dezembro) o tempo esteja muito frio e extremamente seco, com a temperatura mínima em torno de 7 °C, sendo a sensação térmica inferior à temperatura real e registando-se uma amplitude térmica diária acentuada; no início da próxima semana, a temperatura subirá gradualmente. Apela-se aos cidadãos para que acompanhem a evolução do tempo e para que adoptem medidas de prevenção contra o frio.( Data de actualização: 2026-12-26 17H30 )</Portuguese>
+        <English>Under the influence of the winter monsoon, it is expected to be very cold and very dry, with minimum temperatures of around 7 degrees Celsius tomorrow (27th Dec). The wind chill will make it feel colder than the actual temperature, and there will be a significant difference between day and night temperatures. Temperatures will gradually rise early next week. The public is advised to pay attention to weather changes and take appropriate measures.( Update Time: 2026-12-26 17H30 )</English>
+        <Chinese_feed>1</Chinese_feed>
+        <Portuguese_feed>1</Portuguese_feed>
+        <English_feed>1</English_feed>
+      </Description>
+      <TTS>
+        <Chinese>受冬季季風影響，預料明日(12月27日) 天氣嚴寒及極為乾燥，最低氣溫約為攝氏7度，溫度體感會較實際溫度更低，日夜溫差較大；下週初氣溫逐漸回升。請市民留意天氣變化，注意保暖。(於 2026年12月26日17時30分 更新)</Chinese>
+        <Portuguese>Sob a influência da monção de Inverno, prevê-se que amanhã (27 de Dezembro) o tempo esteja muito frio e extremamente seco, com a temperatura mínima em torno de 7 °C, sendo a sensação térmica inferior à temperatura real e registando-se uma amplitude térmica diária acentuada; no início da próxima semana, a temperatura subirá gradualmente. Apela-se aos cidadãos para que acompanhem a evolução do tempo e para que adoptem medidas de prevenção contra o frio.( Data de actualização: 2026-12-26 17H30 )</Portuguese>
+        <English>Under the influence of the winter monsoon, it is expected to be very cold and very dry, with minimum temperatures of around 7 degrees Celsius tomorrow (27th Dec). The wind chill will make it feel colder than the actual temperature, and there will be a significant difference between day and night temperatures. Temperatures will gradually rise early next week. The public is advised to pay attention to weather changes and take appropriate measures.( Update Time: 2026-12-26 17H30 )</English>
+      </TTS>
+    </SpecialInfoReport>
+  </Custom>
+</SpecialInfo>
